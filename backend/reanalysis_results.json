@@ -1,0 +1,1770 @@
+{
+  "newly_detected": [
+    {
+      "dealer_id": 2,
+      "dealer_name": "STONES TOWN & COUNTRY TOY",
+      "dealer_code": "11011",
+      "homepage_url": "https://www.stonestoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.stonestoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://www.stonestoyota.com/search/new-toyota-land-cruiser-rexburg-id/?cy=83440&md=306&tp=new)",
+      "sample_urls": [
+        "https://www.stonestoyota.com/search/new-toyota-grand-highlander-hybrid-rexburg-id/?cy=83440&md=21020&tp=new)",
+        "https://www.stonestoyota.com/search/new-toyota-crown-signia-rexburg-id/?cy=83440&md=22399&tp=new)",
+        "https://www.stonestoyota.com/new-vehicle-quick-quote/)",
+        "https://www.stonestoyota.com/search/new-toyota-rav4-rexburg-id/?cy=83440&md=309&tp=new",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotasequoiaplatinum/toyota_26sequoia4wdplatinum_celestialsilvermetallic)](https://www.stonestoyota.com/search/new-toyota-sequoia-rexburg-id/?cy=83440&md=310&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 18,
+      "dealer_name": "MUNGENAST ALTON TOY.",
+      "dealer_code": "12112",
+      "homepage_url": "https://www.altontoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.altontoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://www.altontoyota.com/search/new-toyota-land-cruiser-alton-il/?cy=62002&md=306&tp=new",
+      "sample_urls": [
+        "https://www.altontoyota.com/search/new-toyota-crown-alton-il/?cy=62002&md=14084&tp=new",
+        "https://www.altontoyota.com/search/new-toyota-tundra-alton-il/?cy=62002&ev=313&md=313&tp=new)",
+        "https://www.altontoyota.com/search/new-toyota-highlander-alton-il/?cy=62002&md=304&tp=new)",
+        "https://www.altontoyota.com/search/new-toyota-corolla-cross-hybrid-alton-il/?cy=62002&md=14129&tp=new",
+        "https://www.altontoyota.com/search/new-toyota-gr-corolla-alton-il/?cy=62002&md=13940&tp=new"
+      ]
+    },
+    {
+      "dealer_id": 19,
+      "dealer_name": "TOYOTA OF BOURBONNAIS",
+      "dealer_code": "12114",
+      "homepage_url": "https://www.toyotaofbourbonnais.com",
+      "markdown_found": true,
+      "markdown_file": "www.toyotaofbourbonnais.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.toyotaofbourbonnais.com/search/new-toyota-land-cruiser-bourbonnais-il/?cy=60914&md=306&tp=new)",
+      "sample_urls": [
+        "https://www.toyotaofbourbonnais.com/search/used-hyundai-bourbonnais-il/?s:pr=1&cy=60914&mk=25&tp=used)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacorollale/toyota_26corollacvtle_classicsilvermetallic)](https://www.toyotaofbourbonnais.com/search/new-toyota-corolla-bourbonnais-il/?cy=60914&md=302&tp=new)",
+        "https://www.toyotaofbourbonnais.com/search/new-toyota-corolla-bourbonnais-il/?cy=60914&md=302&tp=new)",
+        "https://www.toyotaofbourbonnais.com/search/used-volkswagen/tp-mk64/s:yr0/",
+        "https://www.toyotaofbourbonnais.com/search/new-toyota-corolla-cross-bourbonnais-il/?cy=60914&md=11567&tp=new"
+      ]
+    },
+    {
+      "dealer_id": 62,
+      "dealer_name": "CEDAR RAPIDS TOYOTA  INC",
+      "dealer_code": "14015",
+      "homepage_url": "https://www.cedarrapidstoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.cedarrapidstoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://www.cedarrapidstoyota.com/search/new-toyota-land-cruiser-hiawatha-ia/?cy=52233&md=306&tp=new",
+      "sample_urls": [
+        "https://www.cedarrapidstoyota.com/search/new-toyota-corolla-hiawatha-ia/?cy=52233&md=302&tp=new",
+        "https://www.cedarrapidstoyota.com/search/new-toyota-sequoia-hiawatha-ia/?cy=52233&md=310&tp=new",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotapriusle/toyota_25priusle_angularfront_cuttingedge)](https://www.cedarrapidstoyota.com/search/new-toyota-prius-hiawatha-ia/?cy=52233&md=308&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotatacomasr5/toyota_25tacomasr5_angularfront_black)](https://www.cedarrapidstoyota.com/search/new-toyota-tacoma-hiawatha-ia/?cy=52233&md=312&tp=new)",
+        "https://www.cedarrapidstoyota.com/search/new-toyota-rav4-hybrid-hiawatha-ia/?cy=52233&md=3811&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 63,
+      "dealer_name": "DEERY BROTHERS TOYOTA",
+      "dealer_code": "14036",
+      "homepage_url": "https://www.deerybrotherstoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.deerybrotherstoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.deerybrotherstoyota.com/search/new-toyota-land-cruiser-west-burlington-ia/?cy=52655&md=306&tp=new)",
+      "sample_urls": [
+        "https://www.deerybrotherstoyota.com/search/used-buick-west-burlington-ia/?s:pr=0&cy=52655&mk=10&tp=used",
+        "https://www.deerybrotherstoyota.com/used-vehicle-quick-quote/)",
+        "https://www.deerybrotherstoyota.com/search/used-ram-west-burlington-ia/?s:pr=0&cy=52655&mk=51&tp=used)",
+        "https://www.deerybrotherstoyota.com/search/used-honda-west-burlington-ia/?s:pr=0&cy=52655&mk=23&tp=used)",
+        "https://www.deerybrotherstoyota.com/search/new-toyota-crown-signia-west-burlington-ia/?cy=52655&md=22399&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 64,
+      "dealer_name": "TOYOTA OF DES MOINES",
+      "dealer_code": "14044",
+      "homepage_url": "https://www.toyotadm.com",
+      "markdown_found": true,
+      "markdown_file": "www.toyotadm.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.toyotadm.com/search/new-toyota-land-cruiser-grimes-ia/?cy=50111&md=306&tp=new)",
+      "sample_urls": [
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotagrandhighlanderle/toyota_26grandhighlanderle_celestialsilvermetallic)](https://www.toyotadm.com/search/new-toyota-grand-highlander-grimes-ia/?cy=50111&md=21017&tp=new)",
+        "https://www.toyotadm.com/search/used-grimes-ia/?cy=50111&tp=used)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotarav4le/toyota_25rav4le_silverskymetallic)](https://www.toyotadm.com/search/new-toyota-rav4-grimes-ia/?cy=50111&md=309&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotatacomasr5/toyota_25tacomasr5_celestialsilvermetallic)](https://www.toyotadm.com/search/new-toyota-tacoma-grimes-ia/?cy=50111&md=312&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotapriusle/toyota_25priusle_midnightblackmetallic)](https://www.toyotadm.com/search/new-toyota-prius-grimes-ia/?cy=50111&md=308&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 66,
+      "dealer_name": "RICK COLLINS TOYOTA",
+      "dealer_code": "14051",
+      "homepage_url": "https://www.rickcollinstoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.rickcollinstoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://www.rickcollinstoyota.com/search/new-toyota-land-cruiser-sioux-city-ia/?cy=51106&md=306&tp=new)",
+      "sample_urls": [
+        "https://www.rickcollinstoyota.com/search/special-used-sioux-city-ia/?s:pr=0&cy=51106&tp=special&tp=used)",
+        "https://www.rickcollinstoyota.com/search/new-toyota-gr86-sioux-city-ia/?cy=51106&md=12539&tp=new",
+        "https://www.rickcollinstoyota.com/search/used-honda-sioux-city-ia/?cy=51106&mk=23&tp=used",
+        "https://www.rickcollinstoyota.com/search/new-toyota-prius-sioux-city-ia/?cy=51106&md=308&tp=new",
+        "https://www.rickcollinstoyota.com/search/new-toyota-land-cruiser-sioux-city-ia/?cy=51106&md=306&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 76,
+      "dealer_name": "GREEN'S TOY. OF LEXINGTON",
+      "dealer_code": "16005",
+      "homepage_url": "https://www.greenstoyotaoflexington.com",
+      "markdown_found": true,
+      "markdown_file": "www.greenstoyotaoflexington.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.greenstoyotaoflexington.com/search/new-toyota-land-cruiser-lexington-ky/?cy=40505&md=306&tp=new)",
+      "sample_urls": [
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotatundra2wdbedcrewmax51794edition/toyota_26tundra2wdbedcrewmax51794edition_celestialsilvermetallic)](https://www.greenstoyotaoflexington.com/search/new-toyota-tundra-lexington-ky/?cy=40505&md=313&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotasiennale/toyota_25siennale_celestialsilvermetallic)](https://www.greenstoyotaoflexington.com/search/new-toyota-sienna-lexington-ky/?cy=40505&md=311&tp=new)",
+        "https://www.greenstoyotaoflexington.com/search/new-toyota-rav4/?tp=new&mk=63&md=309)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotagrsupramkvfinaledition/toyota_26grsupramkvfinaledition_absolutezero)](https://www.greenstoyotaoflexington.com/search/new-toyota-gr-supra-lexington-ky/?cy=40505&md=8739&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotasequoiaplatinum/toyota_26sequoia4wdplatinum_celestialsilvermetallic)](https://www.greenstoyotaoflexington.com/search/new-toyota-sequoia-lexington-ky/?cy=40505&md=310&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 84,
+      "dealer_name": "TOYOTA ON NICHOLASVILLE",
+      "dealer_code": "16056",
+      "homepage_url": "https://www.toyotaonnicholasville.com",
+      "markdown_found": true,
+      "markdown_file": "www.toyotaonnicholasville.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.toyotaonnicholasville.com/search/new-toyota-land-cruiser-nicholasville-ky/?cy=40356&md=306&tp=new)",
+      "sample_urls": [
+        "https://www.toyotaonnicholasville.com/search/used-lisle-il/?cy=60532&tp=used&ct=60)",
+        "https://www.toyotaonnicholasville.com/search/used-lisle-il/?cy=60532&tp=used&ct=60",
+        "https://www.toyotaonnicholasville.com/search/new-toyota-nicholasville-ky/?cy=40356&tp=new)",
+        "https://www.toyotaonnicholasville.com/search/used-ford-lisle-il/?cy=60532&mk=20&tp=used&ct=60",
+        "https://www.toyotaonnicholasville.com/search/used-mercedes-benz-nicholasville-ky/?cy=40356&mk=39&tp=used)"
+      ]
+    },
+    {
+      "dealer_id": 90,
+      "dealer_name": "ANTWERPEN'S TOYOTA",
+      "dealer_code": "19044",
+      "homepage_url": "https://www.antwerpentoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.antwerpentoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://www.antwerpentoyota.com/search/new-toyota-land-cruiser-clarksville-md/?cy=21029&md=306&tp=new",
+      "sample_urls": [
+        "https://www.antwerpentoyota.com/search/new-toyota-tundra-clarksville-md/?cy=21029&md=313&tp=new",
+        "https://www.antwerpentoyota.com/search/new-toyota-highlander-clarksville-md/?cy=21029&md=304&tp=new",
+        "https://www.antwerpentoyota.com/search/used-clarksville-md/?cy=21029&tp=used)",
+        "https://www.antwerpentoyota.com/search/special-used-clarksville-md/?cy=21029&tp=special&tp=used)",
+        "https://www.antwerpentoyota.com/search/one-owner-used-clarksville-md/?cy=21029&tp=one_owner&tp=used)"
+      ]
+    },
+    {
+      "dealer_id": 96,
+      "dealer_name": "SHEEHY TOYOTA OF LAUREL",
+      "dealer_code": "19076",
+      "homepage_url": "https://www.sheehytoyotalaurel.com",
+      "markdown_found": true,
+      "markdown_file": "www.sheehytoyotalaurel.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.sheehytoyotalaurel.com/search/new-toyota-land-cruiser-laurel-md/?cy=20723&md=306&tp=new)",
+      "sample_urls": [
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotapriusle/toyota_25priusle_midnightblackmetallic)](https://www.sheehytoyotalaurel.com/search/new-toyota-prius-laurel-md/?cy=20723&md=308&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotagrandhighlanderhybridle/toyota_26grandhighlanderhybridleawd_celestialsilvermetallic)](https://www.sheehytoyotalaurel.com/search/new-toyota-grand-highlander-hybrid-laurel-md/?cy=20723&md=21020&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotagrandhighlanderle/toyota_26grandhighlanderle_celestialsilvermetallic)](https://www.sheehytoyotalaurel.com/search/new-toyota-grand-highlander-laurel-md/?cy=20723&md=21017&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotatundra2wdbedcrewmax51794edition/toyota_26tundra2wdbedcrewmax51794edition_celestialsilvermetallic)](https://www.sheehytoyotalaurel.com/search/new-toyota-tundra-laurel-md/?cy=20723&md=313&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyota4runnersr5/toyota_254runnersr5_black)](https://www.sheehytoyotalaurel.com/search/new-toyota-4runner-laurel-md/?cy=20723&md=298&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 102,
+      "dealer_name": "SHEEHY TOYOTA OF TIMONIUM",
+      "dealer_code": "19084",
+      "homepage_url": "https://www.sheehytoyotatimonium.com",
+      "markdown_found": true,
+      "markdown_file": "www.sheehytoyotatimonium.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.sheehytoyotatimonium.com/search/new-toyota-land-cruiser-cockeysville-md/?cy=21030&md=306&tp=new)",
+      "sample_urls": [
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotarav4le/toyota_25rav4le_silverskymetallic)](https://www.sheehytoyotatimonium.com/search/new-toyota-rav4-cockeysville-md/?cy=21030&md=309&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.sheehytoyotatimonium.com/search/new-toyota-land-cruiser-cockeysville-md/?cy=21030&md=306&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotasiennale/toyota_25siennale_celestialsilvermetallic)](https://www.sheehytoyotatimonium.com/search/new-toyota-sienna-cockeysville-md/?cy=21030&md=311&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacorollahybridle/toyota_26corollahybridle_classicsilvermetallic)](https://www.sheehytoyotatimonium.com/search/new-toyota-corolla-hybrid-cockeysville-md/?cy=21030&md=8514&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacamryle/toyota_26camryle_celestialsilvermetallic)](https://www.sheehytoyotatimonium.com/search/new-toyota-camry-cockeysville-md/?cy=21030&md=300&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 116,
+      "dealer_name": "HATCH TOYOTA",
+      "dealer_code": "2038",
+      "homepage_url": "https://www.hatchtoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.hatchtoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.hatchtoyota.com/search/new-toyota-land-cruiser-show-low-az/?cy=85901&md=306&tp=new)",
+      "sample_urls": [
+        "https://www.hatchtoyota.com/search/new-toyota-tundra-show-low-az/?cy=85901&md=313&tp=new/)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacorollacrossl/toyota_26corollacrossl_sonicsilver)](https://www.hatchtoyota.com/search/new-toyota-corolla-cross-show-low-az/?cy=85901&md=11567&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotasequoiaplatinum/toyota_26sequoia4wdplatinum_celestialsilvermetallic)](https://www.hatchtoyota.com/search/new-toyota-sequoia-show-low-az/?cy=85901&md=310&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotahighlanderplatinum/toyota_25highlanderplatinum_celestialsilvermetallic)](https://www.hatchtoyota.com/search/new-toyota-highlander-hybrid-show-low-az/?cy=85901&md=305&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotagrandhighlanderle/toyota_26grandhighlanderle_celestialsilvermetallic)](https://www.hatchtoyota.com/search/new-toyota-grand-highlander-show-low-az/?cy=85901&md=21017&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 142,
+      "dealer_name": "RANDY WISE TOYOTA",
+      "dealer_code": "21125",
+      "homepage_url": "https://www.randywisetoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.randywisetoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://www.randywisetoyota.com/search/new-toyota-land-cruiser-grand-blanc-mi/?cy=48439&md=306&tp=new",
+      "sample_urls": [
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_350/v1/svp/dep/25toyota4runnersr5/toyota_254runnersr5_angularfront_black)](https://www.randywisetoyota.com/search/new-toyota-4runner-grand-blanc-mi/?cy=48439&md=298&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_350/v1/svp/dep/26toyotatundra2wdbedcrewmax51794edition/toyota_26tundra2wdbedcrewmax51794edition_angularfront_blueprint)](https://www.randywisetoyota.com/search/new-toyota-tundra-grand-blanc-mi/?cy=48439&md=313&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_350/v1/svp/dep/26toyotagrandhighlanderle/toyota_26grandhighlanderle_angularfront_blueprint)](https://www.randywisetoyota.com/search/new-toyota-grand-highlander-grand-blanc-mi/?cy=48439&md=21017&tp=new)",
+        "https://www.randywisetoyota.com/search/certified-used-grand-blanc-mi/?cy=48439&tp=certified&tp=used)",
+        "https://www.randywisetoyota.com/search/new-toyota-gr-corolla-grand-blanc-mi/?cy=48439&md=13940&tp=new"
+      ]
+    },
+    {
+      "dealer_id": 143,
+      "dealer_name": "SPARTAN TOYOTA",
+      "dealer_code": "21126",
+      "homepage_url": "https://www.spartantoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.spartantoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": null,
+      "sample_urls": [
+        "https://www.spartantoyota.com/search/new-toyota-4runner-corolla-cross-highlander-rav4-sequoia-venza-lansing-mi/?cy=48911&md=298&md=304&md=309&md=310&md=314&md=11567&tp=new",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_350/v1/svp/dep/25toyotatacomasr5/toyota_25tacomasr5_celestialsilvermetallic)](https://www.spartantoyota.com/search/new-toyota-tacoma-lansing-mi/?cy=48911&md=312&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_350/v1/svp/dep/25toyotagr86base/toyota_25gr86base_generic)](https://www.spartantoyota.com/search/new-toyota-gr86-lansing-mi/?cy=48911&md=12539&tp=new)",
+        "https://s7d9.scene7.com/is/image/streamcompanies/DefaultLeft_600x400_LeaseSlide?$condition=NEW&$BKG=streamcompanies%2F6193AGY6998_Carousel_600x400_Faststart&$DAS_VIS=0&$VINVIS=0&$due_at_signing_replace=Due+at+Signing&$down_payment=%244%2C298&$payment_per_month=%24299&$make=Toyota&$Full_Disclaimer_VIS=0&$VEHICLE=25_Toyota_Tacoma_Double_Cab_5Bed&$OfferExpirationDate=10%2F31%2F2025&$Short_Disclaimer_VIS=1&$monthly_terms=36&$COLORMAIN=%5Cred255%5Cgreen255%5Cblue255&$FONTMAIN=Toyota+Type+Bold&$drivetrain=4X4&$trim=SR5&$model=Tacoma+Double+Cab+5%27Bed&$FONTSUB=Toyota+Type+Bold&$DISCLAIMER=Artwork+for+representational+purposes+only.+Stk%23+5T1006.+VIN+3TMLB5JN0SM173001.+TSRP+%2443%2C444.+Lease+for+%24299.00+per+month+for+36+months.+10%2C000+miles+per+year.+%240.15+per+mile+over.+%244%2C298+due+at+signing+includes+%243%2C999+down+payment.+Includes+.+%240+security+deposit.+Tax%2C+title%2C+license+fees%2C+and+%24280.00+doc+fee+included+in+due+at+signing.+Available+to+qualified+customers+on+approved+credit.+See+dealer+for+full+details.+Dealer+not+responsible+for+typographical+or+numerical+errors.+Expires+10%2F31%2F2025.+&$VehicleVIN=3TMLB5JN0SM173001&$COLORSUB=%5Cred255%5Cgreen255%5Cblue255&$year=2025&$CTACOLOR=%5Cred0%5Cgreen0%5Cblue0&$msrp_toggle_vis=1&$MSRP=&$lease_plus_tax=&1760557026)](https://www.spartantoyota.com/auto/new-2025-toyota-tacoma-lansing-mi/108922697/)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_350/v1/svp/dep/26toyotasequoiaplatinum/toyota_26sequoia4wdplatinum_celestialsilvermetallic)](https://www.spartantoyota.com/search/new-toyota-sequoia-lansing-mi/?cy=48911&md=310&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 157,
+      "dealer_name": "ADAMS TOYOTA LEE'S SUMMIT",
+      "dealer_code": "24026",
+      "homepage_url": "https://www.adamstoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.adamstoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://www.adamstoyota.com/search/new-toyota-land-cruiser-lees-summit-mo/?cy=64086&md=306&tp=new",
+      "sample_urls": [
+        "https://www.adamstoyota.com/search/new-toyota-corolla-cross-hybrid-lees-summit-mo/?cy=64086&md=14129&tp=new)",
+        "https://www.adamstoyota.com/search/new-toyota-tacoma-lees-summit-mo/?cy=64086&md=312&tp=new)",
+        "https://www.adamstoyota.com/search/new-toyota-grand-highlander-hybrid-lees-summit-mo/?cy=64086&md=21020&tp=new",
+        "https://www.adamstoyota.com/search/new-toyota-tacoma-i-force-max-lees-summit-mo/?cy=64086&md=23434&tp=new)",
+        "https://www.adamstoyota.com/search/new-toyota-highlander-lees-summit-mo/?cy=64086&md=304&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 159,
+      "dealer_name": "STRAATMANN TOYOTA",
+      "dealer_code": "24052",
+      "homepage_url": "https://www.straatmanntoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.straatmanntoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://www.straatmanntoyota.com/search/new-toyota-land-cruiser-washington-mo/?cy=63090&md=306&tp=new)",
+      "sample_urls": [
+        "https://www.straatmanntoyota.com/search/new-toyota-land-cruiser-washington-mo/?cy=63090&md=306&tp=new)",
+        "https://www.straatmanntoyota.com/search/new-toyota-grand-highlander-washington-mo/?cy=63090&md=21017&tp=new)",
+        "https://www.straatmanntoyota.com/search/new-toyota-highlander-washington-mo/?cy=63090&md=304&tp=new",
+        "https://www.straatmanntoyota.com/search/new-toyota-sienna-washington-mo/?cy=63090&md=311&tp=new",
+        "https://www.straatmanntoyota.com/search/new-toyota-grand-highlander-hybrid-washington-mo/?cy=63090&md=21020&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 161,
+      "dealer_name": "BALDWIN TOYOTA",
+      "dealer_code": "24059",
+      "homepage_url": "https://www.baldwintoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.baldwintoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_350/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_angularfront_black)](https://www.baldwintoyota.com/search/new-toyota-land-cruiser-poplar-bluff-mo/?cy=63901&md=306&tp=new)",
+      "sample_urls": [
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_350/v1/svp/dep/25toyotarav4hybridle/toyota_25rav4hybridle_angularfront_generic)](https://www.baldwintoyota.com/search/new-toyota-rav4-hybrid-poplar-bluff-mo/?cy=63901&md=3811&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_350/v1/svp/dep/26toyotacorollahatchbackse/toyota_26corollahatchbackse_angularfront_bluecrushmetallic)](https://www.baldwintoyota.com/search/new-toyota-corolla-hatchback-poplar-bluff-mo/?cy=63901&md=7884&tp=new)",
+        "https://www.baldwintoyota.com/search/new-toyota-highlander-rav4-rav4-hybrid-venza-poplar-bluff-mo/?cy=63901&md=304&md=309&md=314&md=3811&tp=new",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_350/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_angularfront_black)](https://www.baldwintoyota.com/search/new-toyota-land-cruiser-poplar-bluff-mo/?cy=63901&md=306&tp=new)",
+        "https://www.baldwintoyota.com/search/used-poplar-bluff-mo/?cy=63901&tp=used)"
+      ]
+    },
+    {
+      "dealer_id": 162,
+      "dealer_name": "MOLLE TOYOTA  INC.",
+      "dealer_code": "24061",
+      "homepage_url": "https://www.molletoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.molletoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.molletoyota.com/search/new-toyota-land-cruiser-kansas-city-mo/?cy=64114&md=306&tp=new)",
+      "sample_urls": [
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotasiennale/toyota_25siennale_celestialsilvermetallic)](https://www.molletoyota.com/search/new-toyota-sienna-kansas-city-mo/?cy=64114&md=311&tp=new)",
+        "https://www.molletoyota.com/search/new-toyota-highlander-kansas-city-mo/?cy=64114&md=304&tp=new",
+        "https://www.molletoyota.com/search/new-toyota-prius-plug-in-hybrid-kansas-city-mo/?cy=64114&md=1144&tp=new)",
+        "https://www.molletoyota.com/search/new-toyota-camry-kansas-city-mo/?cy=64114&md=300&tp=new",
+        "https://www.molletoyota.com/cc-certified-pre-owned-toyota-vehicles-for-sale-near-overland-park-ks-66212/)"
+      ]
+    },
+    {
+      "dealer_id": 163,
+      "dealer_name": "JERRY ACKERMAN TOYOTA",
+      "dealer_code": "24063",
+      "homepage_url": "https://www.ackermantoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.ackermantoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://www.ackermantoyota.com/search/new-toyota-land-cruiser-st-louis-mo/?cy=63139&md=306&tp=new",
+      "sample_urls": [
+        "https://www.ackermantoyota.com/search/new-toyota-4runner-st-louis-mo/?cy=63139&md=298&tp=new",
+        "https://www.ackermantoyota.com/search/new-toyota-st-louis-mo/?cy=63139&tp=new)",
+        "https://www.ackermantoyota.com/search/new-toyota-sienna-st-louis-mo/?cy=63139&md=311&tp=new)",
+        "https://www.ackermantoyota.com/search/new-toyota-highlander-rav4-rav4-hybrid-tacoma-tundra-venza-lisle-il/?cy=60532&md=304&md=309&md=312&md=313&md=314&md=3811&tp=new",
+        "https://www.ackermantoyota.com/search/new-toyota-crown-st-louis-mo/?cy=63139&md=14084&tp=new"
+      ]
+    },
+    {
+      "dealer_id": 164,
+      "dealer_name": "TOYOTA OF WEST PLAINS",
+      "dealer_code": "24068",
+      "homepage_url": "https://www.toyotaofwestplains.com",
+      "markdown_found": true,
+      "markdown_file": "www.toyotaofwestplains.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.toyotaofwestplains.com/search/new-toyota-land-cruiser-west-plains-mo/?cy=65775&md=306&tp=new)",
+      "sample_urls": [
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacorollahybridle/toyota_26corollahybridle_classicsilvermetallic)](https://www.toyotaofwestplains.com/search/new-toyota-corolla-hybrid-west-plains-mo/?cy=65775&md=8514&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotarav4le/toyota_25rav4le_silverskymetallic)](https://www.toyotaofwestplains.com/search/new-toyota-rav4-west-plains-mo/?cy=65775&md=309&tp=new)",
+        "https://www.toyotaofwestplains.com/search/new-toyota-west-plains-mo/?cy=65775&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotarav4hybridle/toyota_25rav4hybridle_silverskymetallic)](https://www.toyotaofwestplains.com/search/new-toyota-rav4-hybrid-west-plains-mo/?cy=65775&md=3811&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotatundra2wdbedcrewmax51794edition/toyota_26tundra2wdbedcrewmax51794edition_celestialsilvermetallic)](https://www.toyotaofwestplains.com/search/new-toyota-tundra-west-plains-mo/?cy=65775&md=313&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 167,
+      "dealer_name": "JOE MACHENS TOYOTA",
+      "dealer_code": "24084",
+      "homepage_url": "https://www.joemachenstoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.joemachenstoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.joemachenstoyota.com/search/new-toyota-land-cruiser-columbia-mo/?cy=65201&md=306&tp=new)",
+      "sample_urls": [
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotatacomasr5/toyota_25tacomasr5_celestialsilvermetallic)](https://www.joemachenstoyota.com/search/new-toyota-tacoma-columbia-mo/?cy=65201&md=312&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotatundra2wdbedcrewmax51794edition/toyota_26tundra2wdbedcrewmax51794edition_celestialsilvermetallic)](https://www.joemachenstoyota.com/search/new-toyota-tundra-columbia-mo/?cy=65201&md=313&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotagr86base/toyota_25gr86base_generic)](https://www.joemachenstoyota.com/search/new-toyota-gr86-columbia-mo/?cy=65201&md=12539&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotarav4hybridle/toyota_25rav4hybridle_silverskymetallic)](https://www.joemachenstoyota.com/search/new-toyota-rav4-hybrid-columbia-mo/?cy=65201&md=3811&tp=new)",
+        "https://www.joemachenstoyota.com/search/used-columbia-mo/?cy=65201&tp=used)"
+      ]
+    },
+    {
+      "dealer_id": 213,
+      "dealer_name": "GAULT TOYOTA",
+      "dealer_code": "31113",
+      "homepage_url": "https://www.gaulttoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.gaulttoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://www.gaulttoyota.com/search/new-toyota-land-cruiser-endicott-ny/?cy=13760&md=306&tp=new",
+      "sample_urls": [
+        "https://www.gaulttoyota.com/search/one-owner-used-endicott-ny/?cy=13760&tp=one_owner&tp=used",
+        "https://www.gaulttoyota.com/search/new-toyota-corolla-cross-hybrid-endicott-ny/?cy=13760&md=14129&tp=new",
+        "https://www.gaulttoyota.com/search/new-toyota-corolla-hatchback-endicott-ny/?cy=13760&md=7884&tp=new)",
+        "https://www.gaulttoyota.com/search/new-toyota-prius-endicott-ny/?cy=13760&md=308&tp=new",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotatundra2wdbedcrewmax51794edition/toyota_26tundra2wdbedcrewmax51794edition_celestialsilvermetallic)](https://www.gaulttoyota.com/search/new-toyota-tundra-endicott-ny/?cy=13760&md=313&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 244,
+      "dealer_name": "THAYER TOYOTA",
+      "dealer_code": "34092",
+      "homepage_url": "https://www.thayertoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.thayertoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://www.thayertoyota.com/search/new-toyota-land-cruiser-bowling-green-oh/?cy=43402&md=306&tp=new",
+      "sample_urls": [
+        "https://www.thayertoyota.com/search/new-toyota-corolla-hybrid-bowling-green-oh/?cy=43402&md=8514&tp=new)",
+        "https://www.thayertoyota.com/search/new-toyota-rav4-bowling-green-oh/?cy=43402&md=309&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotasiennale/toyota_25siennale_celestialsilvermetallic)](https://www.thayertoyota.com/search/new-toyota-sienna-bowling-green-oh/?cy=43402&md=311&tp=new)",
+        "https://www.thayertoyota.com/search/new-toyota-grand-highlander-bowling-green-oh/?cy=43402&md=21017&tp=new)",
+        "https://www.thayertoyota.com/search/new-toyota-corolla-bowling-green-oh/?cy=43402&md=302&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 261,
+      "dealer_name": "ROGERS TOYOTA/HERMISTON",
+      "dealer_code": "36095",
+      "homepage_url": "https://www.toyotaofhermiston.com",
+      "markdown_found": true,
+      "markdown_file": "www.toyotaofhermiston.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://www.toyotaofhermiston.com/search/new-toyota-land-cruiser-hermiston-or/?cy=97838&md=306&tp=new",
+      "sample_urls": [
+        "https://www.toyotaofhermiston.com/search/new-toyota-crown-hermiston-or/?cy=97838&md=14084&tp=new",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_350/v1/svp/dep/26toyotatundra2wdbedcrewmax51794edition/toyota_26tundra2wdbedcrewmax51794edition_angularfront_blueprint)](https://www.toyotaofhermiston.com/search/new-toyota-tundra-hermiston-or/?cy=97838&md=313&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_350/v1/svp/dep/26toyotahighlanderxle/toyota_26highlanderxleawd_angularfront_blueprint)](https://www.toyotaofhermiston.com/search/new-toyota-highlander-hermiston-or/?cy=97838&md=304&tp=new)",
+        "https://www.toyotaofhermiston.com/search/new-toyota-land-cruiser-hermiston-or/?cy=97838&md=306&tp=new",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_350/v1/svp/dep/26toyotagrandhighlanderhybridle/toyota_26grandhighlanderhybridleawd_angularfront_blueprint)](https://www.toyotaofhermiston.com/search/new-toyota-grand-highlander-hybrid-hermiston-or/?cy=97838&md=21020&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 280,
+      "dealer_name": "BREWER AIRPORT TOYOTA",
+      "dealer_code": "37194",
+      "homepage_url": "https://www.brewerairporttoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.brewerairporttoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.brewerairporttoyota.com/search/new-toyota-land-cruiser-moon-township-pa/?cy=15046&md=306&tp=new)",
+      "sample_urls": [
+        "https://www.brewerairporttoyota.com/search/new-toyota-crown-moon-township-pa/?cy=15046&md=14084&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotagrandhighlanderle/toyota_26grandhighlanderle_celestialsilvermetallic)](https://www.brewerairporttoyota.com/search/new-toyota-grand-highlander-moon-township-pa/?cy=15046&md=21017&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotapriusle/toyota_25priusle_midnightblackmetallic)](https://www.brewerairporttoyota.com/search/new-toyota-prius-moon-township-pa/?cy=15046&md=308&tp=new)",
+        "https://www.brewerairporttoyota.com/search/new-toyota-gr-corolla-moon-township-pa/?cy=15046&md=13940&tp=new",
+        "https://www.brewerairporttoyota.com/search/special-used-moon-pa/?cy=15046&tp=special&tp=used"
+      ]
+    },
+    {
+      "dealer_id": 283,
+      "dealer_name": "LEADCAR TOYOTA HAZLETON",
+      "dealer_code": "37202",
+      "homepage_url": "https://www.leadcartoyotahazleton.com",
+      "markdown_found": true,
+      "markdown_file": "www.leadcartoyotahazleton.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://www.leadcartoyotahazleton.com/search/new-toyota-land-cruiser-hazleton-pa/?cy=18202&md=306&tp=new)",
+      "sample_urls": [
+        "https://www.leadcartoyotahazleton.com/search/new-toyota-prius-plug-in-hybrid-hazleton-pa/?cy=18202&md=1144&tp=new",
+        "https://www.leadcartoyotahazleton.com/search/new-toyota-rav4-hybrid-hazleton-pa/?cy=18202&md=3811&tp=new)",
+        "https://www.leadcartoyotahazleton.com/search/new-toyota-crown-hazleton-pa/?cy=18202&md=14084&tp=new",
+        "https://www.leadcartoyotahazleton.com/search/new-toyota-prius-plug-in-hybrid-hazleton-pa/?cy=18202&md=1144&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacrownxle/toyota_26crownxleawd_oxygenwhite)](https://www.leadcartoyotahazleton.com/search/new-toyota-crown-hazleton-pa/?cy=18202&md=14084&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 288,
+      "dealer_name": "DENNY MENHOLT TOYOTA",
+      "dealer_code": "40021",
+      "homepage_url": "https://www.dennymenholttoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.dennymenholttoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.dennymenholttoyota.com/search/new-toyota-land-cruiser-rapid-city-sd/?cy=57702&md=306&tp=new)",
+      "sample_urls": [
+        "https://www.dennymenholttoyota.com/search/used-lincoln-rapid-city-sd/?cy=57702&mk=34&tp=used)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotatacomasr5/toyota_25tacomasr5_celestialsilvermetallic)](https://www.dennymenholttoyota.com/search/new-toyota-tacoma-rapid-city-sd/?cy=57702&md=312&tp=new)",
+        "https://www.dennymenholttoyota.com/search/used-volkswagen-rapid-city-sd/?cy=57702&mk=64&tp=used",
+        "https://www.dennymenholttoyota.com/search/certified-used-rapid-city-sd/?cy=57702&tp=certified&tp=used)",
+        "https://www.dennymenholttoyota.com/vehicle-brochures/)"
+      ]
+    },
+    {
+      "dealer_id": 292,
+      "dealer_name": "TOYOTA SALINAS",
+      "dealer_code": "4046",
+      "homepage_url": "https://www.toyotasalinas.com",
+      "markdown_found": true,
+      "markdown_file": "www.toyotasalinas.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.toyotasalinas.com/search/new-toyota-land-cruiser-salinas-ca/?cy=93907&md=306&tp=new)",
+      "sample_urls": [
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotagrandhighlanderle/toyota_26grandhighlanderle_celestialsilvermetallic)](https://www.toyotasalinas.com/search/new-toyota-grand-highlander-salinas-ca/?cy=93907&md=21017&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotagrandhighlanderhybridle/toyota_26grandhighlanderhybridleawd_celestialsilvermetallic)](https://www.toyotasalinas.com/search/new-toyota-grand-highlander-hybrid-salinas-ca/?cy=93907&md=21020&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotarav4hybridle/toyota_25rav4hybridle_silverskymetallic)](https://www.toyotasalinas.com/search/new-toyota-rav4-hybrid-salinas-ca/?cy=93907&md=3811&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotatundra2wdbedcrewmax51794edition/toyota_26tundra2wdbedcrewmax51794edition_celestialsilvermetallic)](https://www.toyotasalinas.com/search/new-toyota-tundra-salinas-ca/?cy=93907&md=313&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacorollahybridle/toyota_26corollahybridle_classicsilvermetallic)](https://www.toyotasalinas.com/search/new-toyota-corolla-hybrid-salinas-ca/?cy=93907&md=8514&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 299,
+      "dealer_name": "CAPITAL TOYOTA",
+      "dealer_code": "41001",
+      "homepage_url": "https://www.capitaltoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.capitaltoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://www.capitaltoyota.com/search/new-toyota-land-cruiser-chattanooga-tn/?cy=37421&md=306&tp=new",
+      "sample_urls": [
+        "https://www.capitaltoyota.com/search/new-toyota-corolla-chattanooga-tn/?cy=37421&md=302&tp=new)",
+        "https://www.capitaltoyota.com/search/new-toyota-crown-signia-chattanooga-tn/?cy=37421&md=22399&tp=new)",
+        "https://www.capitaltoyota.com/search/new-toyota-grand-highlander-chattanooga-tn/?cy=37421&md=21017&tp=new",
+        "https://www.capitaltoyota.com/search/special-used-chattanooga-tn/?cy=37421&tp=special&tp=used/)",
+        "https://static.tdap.toyota.com/CAMPublic/d/asset/Cincinnati/October-2025-CIN-TCUV/October-2025-CIN-TCUV/1400/524/10-25_01_Cincinnati-October-2025-CIN-TCUV_1400x524_b1a1_Corolla-Hybrid-Corolla-Hatchback-Corolla-Cross-Hybrid-Corolla-Cross-Corolla-Camry-bZ4X-RAV4_O_xta.jpeg)](https://www.capitaltoyota.com/search/used-certified-toyota/?tp=used&tp=certified&mk=63)"
+      ]
+    },
+    {
+      "dealer_id": 303,
+      "dealer_name": "CUMBERLAND TOYOTA",
+      "dealer_code": "41050",
+      "homepage_url": "https://www.cumberlandtoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.cumberlandtoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://www.cumberlandtoyota.com/search/new-toyota-land-cruiser-cookeville-tn/?cy=38501&md=306&tp=new)",
+      "sample_urls": [
+        "https://www.cumberlandtoyota.com/search/new-toyota-tacoma-cookeville-tn/?cy=38501&md=312&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacorollahatchbackse/toyota_26corollahatchbackse_angularfront_bluecrushmetallic)](https://www.cumberlandtoyota.com/search/new-toyota-corolla-hatchback-cookeville-tn/?cy=38501&md=7884&tp=new)",
+        "https://www.cumberlandtoyota.com/search/new-toyota-corolla-hybrid-cookeville-tn/?cy=38501&md=8514&tp=new)",
+        "https://www.cumberlandtoyota.com/search/new-toyota-corolla-cookeville-tn/?cy=38501&md=302&tp=new)",
+        "https://www.cumberlandtoyota.com/search/new-toyota-grand-highlander-cookeville-tn/?cy=38501&md=21017&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 305,
+      "dealer_name": "TOYOTA KNOXVILLE",
+      "dealer_code": "41060",
+      "homepage_url": "https://www.toyotaknoxville.com",
+      "markdown_found": true,
+      "markdown_file": "www.toyotaknoxville.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotalandcruiser1958/toyota_25landcruiser1958_black)](https://www.toyotaknoxville.com/search/new-toyota-land-cruiser-knoxville-tn/?cy=37922&md=306&tp=new)",
+      "sample_urls": [
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacamryle/toyota_26camryle_celestialsilvermetallic)](https://www.toyotaknoxville.com/search/new-toyota-camry-knoxville-tn/?cy=37922&md=300&tp=new)",
+        "https://www.toyotaknoxville.com/search/new-toyota-camry-knoxville-tn/?cy=37922&md=300&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotagrandhighlanderxle/toyota_25grandhighlanderxle_celestialsilvermetallic)](https://www.toyotaknoxville.com/search/new-toyota-grand-highlander-knoxville-tn/?cy=37922&md=21017&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotagrandhighlanderle/toyota_26grandhighlanderle_celestialsilvermetallic)](https://www.toyotaknoxville.com/search/new-toyota-grand-highlander-knoxville-tn/?cy=37922&md=21017&tp=new)",
+        "https://www.toyotaknoxville.com/search/new-toyota-gr-corolla-knoxville-tn/?cy=37922&md=13940&tp=new"
+      ]
+    },
+    {
+      "dealer_id": 310,
+      "dealer_name": "TOYOTA OF COOL SPRINGS",
+      "dealer_code": "41078",
+      "homepage_url": "https://www.toyotaofcoolsprings.com",
+      "markdown_found": true,
+      "markdown_file": "www.toyotaofcoolsprings.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://www.toyotaofcoolsprings.com/search/new-toyota-land-cruiser-franklin-tn/?cy=37067&md=306&tp=new",
+      "sample_urls": [
+        "https://www.toyotaofcoolsprings.com/search/new-toyota-corolla-cross-hybrid-franklin-tn/?cy=37067&md=14129&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacorollale/toyota_26corollacvtle_blueprint)](https://www.toyotaofcoolsprings.com/search/new-toyota-corolla-franklin-tn/?cy=37067&md=302&tp=new)",
+        "https://static.tdap.toyota.com/CAMPublic/d/asset/Cincinnati/October-2025-CIN-Camry-Lease/October-2025-CIN-Camry-Lease/1920/600/10-25_01_Cincinnati-October-2025-CIN-Camry-Lease_1920x600_68d2_Camry_O_xta.jpeg)](https://www.toyotaofcoolsprings.com/search/new-toyota-camry/?tp=new&mk=63&md=300)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotarav4hybridle/toyota_25rav4hybridle_silverskymetallic)](https://www.toyotaofcoolsprings.com/search/new-toyota-rav4-hybrid-franklin-tn/?cy=37067&md=3811&tp=new)",
+        "https://www.toyotaofcoolsprings.com/search/new-toyota-franklin-tn/?cy=37067&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 311,
+      "dealer_name": "TOYOTA OF MURFREESBORO",
+      "dealer_code": "41079",
+      "homepage_url": "https://www.toyotaofmurfreesboro.com",
+      "markdown_found": true,
+      "markdown_file": "www.toyotaofmurfreesboro.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.toyotaofmurfreesboro.com/search/new-toyota-land-cruiser-murfreesboro-tn/?cy=37129&md=306&tp=new)",
+      "sample_urls": [
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotapriusle/toyota_25priusle_midnightblackmetallic)](https://www.toyotaofmurfreesboro.com/search/new-toyota-prius-murfreesboro-tn/?cy=37129&md=308&tp=new)",
+        "https://www.toyotaofmurfreesboro.com/search/new-toyota-highlander-murfreesboro-tn/?cy=37129&md=304&tp=new)",
+        "https://www.toyotaofmurfreesboro.com/search/new-toyota-rav4-murfreesboro-tn/?cy=37129&md=309&tp=new)",
+        "https://www.toyotaofmurfreesboro.com/search/new-toyota-tundra-murfreesboro-tn/?cy=37129&md=313&tp=new",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotatacomasr5/toyota_25tacomasr5_celestialsilvermetallic)](https://www.toyotaofmurfreesboro.com/search/new-toyota-tacoma-murfreesboro-tn/?cy=37129&md=312&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 335,
+      "dealer_name": "NORTHRIDGE TOYOTA",
+      "dealer_code": "4244",
+      "homepage_url": "https://www.northridgetoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.northridgetoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.northridgetoyota.com/search/new-toyota-land-cruiser-northridge-ca/?cy=91324&md=306&tp=new)",
+      "sample_urls": [
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacorollale/toyota_26corollacvtle_classicsilvermetallic)](https://www.northridgetoyota.com/search/new-toyota-corolla-northridge-ca/?cy=91324&md=302&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacorollahatchbackse/toyota_26corollahatchbackse_classicsilvermetallic)](https://www.northridgetoyota.com/search/new-toyota-corolla-hatchback-northridge-ca/?cy=91324&md=7884&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacorollacrosshybrids/toyota_26corollacross4wdshybrid_sonicsilver)](https://www.northridgetoyota.com/search/new-toyota-corolla-cross-hybrid-northridge-ca/?cy=91324&md=14129&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotapriusle/toyota_25priusle_midnightblackmetallic)](https://www.northridgetoyota.com/search/new-toyota-prius-northridge-ca/?cy=91324&md=308&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotasiennale/toyota_25siennale_celestialsilvermetallic)](https://www.northridgetoyota.com/search/new-toyota-sienna-northridge-ca/?cy=91324&md=311&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 341,
+      "dealer_name": "FUTURE TOYOTA/YUBA CITY",
+      "dealer_code": "4265",
+      "homepage_url": "https://www.futuretoyotayubacity.com",
+      "markdown_found": true,
+      "markdown_file": "www.futuretoyotayubacity.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://www.futuretoyotayubacity.com/search/new-toyota-land-cruiser-yuba-city-ca/?cy=95993&md=306&tp=new)",
+      "sample_urls": [
+        "https://www.futuretoyotayubacity.com/search/new-toyota-rav4-plug-in-hybrid-yuba-city-ca/?cy=95993&md=22876&tp=new",
+        "https://www.futuretoyotayubacity.com/search/new-toyota-tundra-i-force-max-yuba-city-ca/?cy=95993&md=20651&tp=new)",
+        "https://www.futuretoyotayubacity.com/search/special/?tp=special",
+        "https://www.futuretoyotayubacity.com/search/new-toyota-camry-yuba-city-ca/?cy=95993&md=300&tp=new",
+        "https://www.futuretoyotayubacity.com/search/new-toyota-yuba-city-ca/?cy=95993&tp=new)PRE-OWNED"
+      ]
+    },
+    {
+      "dealer_id": 373,
+      "dealer_name": "SHEEHY TOYOTA OF STAFFORD",
+      "dealer_code": "45091",
+      "homepage_url": "https://www.sheehytoyotastafford.com",
+      "markdown_found": true,
+      "markdown_file": "www.sheehytoyotastafford.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.sheehytoyotastafford.com/search/new-toyota-land-cruiser-stafford-va/?cy=22554&md=306&tp=new)",
+      "sample_urls": [
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotagrandhighlanderle/toyota_26grandhighlanderle_celestialsilvermetallic)](https://www.sheehytoyotastafford.com/search/new-toyota-grand-highlander-stafford-va/?cy=22554&md=21017&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotagr86base/toyota_25gr86base_generic)](https://www.sheehytoyotastafford.com/search/new-toyota-gr86-stafford-va/?cy=22554&md=12539&tp=new)",
+        "https://www.sheehytoyotastafford.com/search/used-stafford-va/?cy=22554&tp=used/)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacrownxle/toyota_26crownxleawd_oxygenwhite)](https://www.sheehytoyotastafford.com/search/new-toyota-crown-stafford-va/?cy=22554&md=14084&tp=new)",
+        "https://www.sheehytoyotastafford.com/search/new-special-toyota-stafford-va/?cy=22554&tp=new&tp=special)"
+      ]
+    },
+    {
+      "dealer_id": 374,
+      "dealer_name": "SHEEHY TOY FREDERICKSBURG",
+      "dealer_code": "45092",
+      "homepage_url": "https://www.sheehytoyotafredericksburg.com",
+      "markdown_found": true,
+      "markdown_file": "www.sheehytoyotafredericksburg.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.sheehytoyotafredericksburg.com/search/new-toyota-land-cruiser-fredericksburg-va/?cy=22408&md=306&tp=new)",
+      "sample_urls": [
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacorollacrossl/toyota_26corollacrossl_sonicsilver)](https://www.sheehytoyotafredericksburg.com/search/new-toyota-corolla-cross-fredericksburg-va/?cy=22408&md=11567&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotarav4hybridle/toyota_25rav4hybridle_silverskymetallic)](https://www.sheehytoyotafredericksburg.com/search/new-toyota-rav4-hybrid-fredericksburg-va/?cy=22408&md=3811&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacamryle/toyota_26camryle_celestialsilvermetallic)](https://www.sheehytoyotafredericksburg.com/search/new-toyota-camry-fredericksburg-va/?cy=22408&md=300&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.sheehytoyotafredericksburg.com/search/new-toyota-land-cruiser-fredericksburg-va/?cy=22408&md=306&tp=new)",
+        "https://www.sheehytoyotafredericksburg.com/search/certified-used-fredericksburg-va/?cy=22408&tp=certified&tp=used)"
+      ]
+    },
+    {
+      "dealer_id": 383,
+      "dealer_name": "DOXON TOYOTA",
+      "dealer_code": "46003",
+      "homepage_url": "https://www.doxontoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.doxontoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.doxontoyota.com/search/new-toyota-land-cruiser-auburn-wa/?cy=98002&md=306&tp=new)",
+      "sample_urls": [
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyota4runnersr5/toyota_254runnersr5_black)](https://www.doxontoyota.com/search/new-toyota-4runner-auburn-wa/?cy=98002&md=298&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacrownxle/toyota_26crownxleawd_oxygenwhite)](https://www.doxontoyota.com/search/new-toyota-crown-auburn-wa/?cy=98002&md=14084&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotarav4le/toyota_25rav4le_silverskymetallic)](https://www.doxontoyota.com/search/new-toyota-rav4-auburn-wa/?cy=98002&md=309&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacorollahatchbackse/toyota_26corollahatchbackse_classicsilvermetallic)](https://www.doxontoyota.com/search/new-toyota-corolla-hatchback-auburn-wa/?cy=98002&md=7884&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotarav4hybridle/toyota_25rav4hybridle_silverskymetallic)](https://www.doxontoyota.com/search/new-toyota-rav4-hybrid-auburn-wa/?cy=98002&md=3811&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 384,
+      "dealer_name": "RODLAND TOYOTA",
+      "dealer_code": "46009",
+      "homepage_url": "https://www.rodlandtoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.rodlandtoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.rodlandtoyota.com/search/new-toyota-land-cruiser-everett-wa/?cy=98203&md=306&tp=new)",
+      "sample_urls": [
+        "https://www.rodlandtoyota.com/search/new-toyota-everett-wa/?cy=98203&tp=new)",
+        "https://static.tdap.toyota.com/CAMPublic/d/asset/Western-Washington/October-2025-WW-RAV4/October-2025-WW-RAV4/1400/524/10-25_01_Western-Washington-October-2025-WW-RAV4_1400x524_a7df_RAV4_O_xta.jpeg)](https://www.rodlandtoyota.com/search/toyota-rav4/?mk=63&md=309)[![October",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacorollacrosshybrids/toyota_26corollacross4wdshybrid_sonicsilver)](https://www.rodlandtoyota.com/search/new-toyota-corolla-cross-hybrid-everett-wa/?cy=98203&md=14129&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyota4runnersr5/toyota_254runnersr5_black)](https://www.rodlandtoyota.com/search/new-toyota-4runner-everett-wa/?cy=98203&md=298&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotagrcorolla/toyota_25grcorolla_black)](https://www.rodlandtoyota.com/search/new-toyota-gr-corolla-everett-wa/?cy=98203&md=13940&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 386,
+      "dealer_name": "WILDER TOYOTA",
+      "dealer_code": "46061",
+      "homepage_url": "https://www.wildertoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.wildertoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://www.wildertoyota.com/search/new-toyota-land-cruiser-port-angeles-wa/?cy=98362&md=306&tp=new",
+      "sample_urls": [
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotatacomasr5/toyota_25tacomasr5_celestialsilvermetallic)](https://www.wildertoyota.com/search/new-toyota-tacoma-port-angeles-wa/?cy=98362&md=312&tp=new)",
+        "https://www.wildertoyota.com/search/used-toyota-port-angeles-wa/?cy=98362&mk=63&tp=used",
+        "https://www.wildertoyota.com/search/new-toyota-land-cruiser-port-angeles-wa/?cy=98362&md=306&tp=new",
+        "https://www.wildertoyota.com/search/new-toyota-crown-signia-port-angeles-wa/?cy=98362&md=22399&tp=new",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacorollale/toyota_26corollacvtle_classicsilvermetallic)](https://www.wildertoyota.com/search/new-toyota-corolla-port-angeles-wa/?cy=98362&md=302&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 389,
+      "dealer_name": "FOOTHILLS TOYOTA",
+      "dealer_code": "46078",
+      "homepage_url": "https://www.foothillstoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.foothillstoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://www.foothillstoyota.com/search/new-toyota-land-cruiser-burlington-wa/?cy=98233&md=306&tp=new)",
+      "sample_urls": [
+        "https://www.foothillstoyota.com/search/new-toyota-prius-burlington-wa/?cy=98233&md=308&tp=new",
+        "https://www.foothillstoyota.com/search/new-toyota-rav4-burlington-wa/?cy=98233&md=309&tp=new)",
+        "https://www.foothillstoyota.com/search/new-toyota-crown-burlington-wa/?cy=98233&md=14084&tp=new)",
+        "https://www.foothillstoyota.com/search/new-toyota-camry-burlington-wa/?cy=98233&md=300&tp=new)",
+        "https://www.foothillstoyota.com/search/new-toyota-land-cruiser-burlington-wa/?cy=98233&md=306&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 406,
+      "dealer_name": "TOYOTA OF TRI-CITIES",
+      "dealer_code": "46112",
+      "homepage_url": "https://www.toyotaoftricities.com",
+      "markdown_found": true,
+      "markdown_file": "www.toyotaoftricities.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.toyotaoftricities.com/search/new-toyota-land-cruiser-kennewick-wa/?cy=99336&md=306&tp=new)",
+      "sample_urls": [
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotagrandhighlanderle/toyota_26grandhighlanderle_celestialsilvermetallic)](https://www.toyotaoftricities.com/search/new-toyota-grand-highlander-kennewick-wa/?cy=99336&md=21017&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacorollale/toyota_26corollacvtle_classicsilvermetallic)](https://www.toyotaoftricities.com/search/new-toyota-corolla-kennewick-wa/?cy=99336&md=302&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotagr86base/toyota_25gr86base_generic)](https://www.toyotaoftricities.com/search/new-toyota-gr86-kennewick-wa/?cy=99336&md=12539&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.toyotaoftricities.com/search/new-toyota-land-cruiser-kennewick-wa/?cy=99336&md=306&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotasequoiaplatinum/toyota_26sequoia4wdplatinum_celestialsilvermetallic)](https://www.toyotaoftricities.com/search/new-toyota-sequoia-kennewick-wa/?cy=99336&md=310&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 413,
+      "dealer_name": "BUCKHANNON TOYOTA",
+      "dealer_code": "47027",
+      "homepage_url": "https://www.buckhannontoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.buckhannontoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.buckhannontoyota.com/search/new-toyota-land-cruiser-buckhannon-wv/?cy=26201&md=306&tp=new)",
+      "sample_urls": [
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotagrcorolla/toyota_25grcorolla_black)](https://www.buckhannontoyota.com/search/new-toyota-gr-corolla-buckhannon-wv/?cy=26201&md=13940&tp=new)",
+        "https://www.buckhannontoyota.com/search/new-toyota-corolla-cross-hybrid-buckhannon-wv/?cy=26201&md=14129&tp=new",
+        "https://www.buckhannontoyota.com/search/new-toyota-prius-buckhannon-wv/?cy=26201&md=308&tp=new",
+        "https://www.buckhannontoyota.com/search/new-toyota-rav4-plug-in-hybrid-buckhannon-wv/?cy=26201&md=22876&tp=new",
+        "https://www.buckhannontoyota.com/search/new-special-toyota-buckhannon-wv/?cy=26201&tp=new&tp=special"
+      ]
+    },
+    {
+      "dealer_id": 419,
+      "dealer_name": "LE MIEUX & SON TOYOTA",
+      "dealer_code": "48005",
+      "homepage_url": "https://www.lemieuxtoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.lemieuxtoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://www.lemieuxtoyota.com/search/new-toyota-land-cruiser-green-bay-wi/?cy=54304&md=306&tp=new)",
+      "sample_urls": [
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotarav4hybridle/toyota_25rav4hybridle_angularfront_generic)](https://www.lemieuxtoyota.com/search/new-toyota-rav4-hybrid-green-bay-wi/?cy=54304&md=3811&tp=new)",
+        "https://www.lemieuxtoyota.com/search/new-toyota-rav4-hybrid-green-bay-wi/?cy=54304&md=3811&tp=new)",
+        "https://www.lemieuxtoyota.com/search/new-toyota-corolla-green-bay-wi/?cy=54304&md=302&tp=new",
+        "https://www.lemieuxtoyota.com/search/new-toyota-camry-green-bay-wi/?cy=54304&md=300&tp=new",
+        "https://www.lemieuxtoyota.com/search/new-toyota-tundra-green-bay-wi/?cy=54304&ev=313&md=313&tp=new"
+      ]
+    },
+    {
+      "dealer_id": 422,
+      "dealer_name": "HESSER TOYOTA",
+      "dealer_code": "48045",
+      "homepage_url": "https://www.hessertoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.hessertoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.hessertoyota.com/search/new-toyota-land-cruiser-janesville-wi/?cy=53545&md=306&tp=new)",
+      "sample_urls": [
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacorollahatchbackse/toyota_26corollahatchbackse_classicsilvermetallic)](https://www.hessertoyota.com/search/new-toyota-corolla-hatchback-janesville-wi/?cy=53545&md=7884&tp=new)",
+        "https://smartpath.hessertoyota.com/inventory/search?dealerCd=48045&source=t3&zipcode=53545&type=used)",
+        "https://smartpath.hessertoyota.com/inventory?dealerCd=48045&source=t3)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacrownxle/toyota_26crownxleawd_oxygenwhite)](https://www.hessertoyota.com/search/new-toyota-crown-janesville-wi/?cy=53545&md=14084&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacorollacrosshybrids/toyota_26corollacross4wdshybrid_sonicsilver)](https://www.hessertoyota.com/search/new-toyota-corolla-cross-hybrid-janesville-wi/?cy=53545&md=14129&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 447,
+      "dealer_name": "WESTERN SLOPE TOYOTA",
+      "dealer_code": "5055",
+      "homepage_url": "https://www.westernslopetoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.westernslopetoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.westernslopetoyota.com/search/new-toyota-land-cruiser-grand-junction-co/?cy=81505&md=306&tp=new)",
+      "sample_urls": [
+        "https://smartpath.westernslopetoyota.com/inventory?dealerCd=05055&source=t3)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacorollale/toyota_26corollacvtle_classicsilvermetallic)](https://www.westernslopetoyota.com/search/new-toyota-corolla-grand-junction-co/?cy=81505&md=302&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotatundra2wdbedcrewmax51794edition/toyota_26tundra2wdbedcrewmax51794edition_celestialsilvermetallic)](https://www.westernslopetoyota.com/search/new-toyota-tundra-grand-junction-co/?cy=81505&ev=313&md=313&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotagrandhighlanderle/toyota_26grandhighlanderle_celestialsilvermetallic)](https://www.westernslopetoyota.com/search/new-toyota-grand-highlander-grand-junction-co/?cy=81505&md=21017&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacorollacrosshybrids/toyota_26corollacross4wdshybrid_sonicsilver)](https://www.westernslopetoyota.com/search/new-toyota-corolla-cross-hybrid-grand-junction-co/?cy=81505&md=14129&tp=new)"
+      ]
+    },
+    {
+      "dealer_id": 457,
+      "dealer_name": "GROOVE TOYOTA",
+      "dealer_code": "5078",
+      "homepage_url": "https://www.groovetoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.groovetoyota.com_.md",
+      "backend_type": "DEALER_SOCKET",
+      "confidence": 0.9,
+      "indicators": [
+        "DealerSocket Geographic Pattern"
+      ],
+      "variant": "geographic",
+      "land_cruiser_url": "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotalandcruiser4wd1958/toyota_26landcruiser4wd1958_black)](https://www.groovetoyota.com/search/new-toyota-land-cruiser-englewood-co/?cy=80113&md=306&tp=new)",
+      "sample_urls": [
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacorollacrosshybrids/toyota_26corollacross4wdshybrid_sonicsilver)](https://www.groovetoyota.com/search/new-toyota-corolla-cross-hybrid-englewood-co/?cy=80113&md=14129&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/26toyotacorollahatchbackse/toyota_26corollahatchbackse_classicsilvermetallic)](https://www.groovetoyota.com/search/new-toyota-corolla-hatchback-englewood-co/?cy=80113&md=7884&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotagrcorolla/toyota_25grcorolla_black)](https://www.groovetoyota.com/search/new-toyota-gr-corolla-englewood-co/?cy=80113&md=13940&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotarav4hybridle/toyota_25rav4hybridle_silverskymetallic)](https://www.groovetoyota.com/search/new-toyota-rav4-hybrid-englewood-co/?cy=80113&md=3811&tp=new)",
+        "https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_250/v1/svp/dep/25toyotatacomasr5/toyota_25tacomasr5_celestialsilvermetallic)](https://www.groovetoyota.com/search/new-toyota-tacoma-englewood-co/?cy=80113&md=312&tp=new)"
+      ]
+    }
+  ],
+  "still_unknown": [
+    {
+      "dealer_id": 6,
+      "dealer_name": "TETON TOYOTA",
+      "dealer_code": "11035",
+      "homepage_url": "https://www.tetontoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.tetontoyota.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": "https://www.tetontoyota.com/inventory/new/toyota/land-cruiser?years=2025&paymenttype=cash)",
+      "sample_urls": [
+        "https://www.tetontoyota.com/inventory/used)",
+        "https://www.tetontoyota.com/specials/vehicle-specials)",
+        "https://www.tetontoyota.com/inventory/new/toyota/highlander-hybrid?years=2025&paymenttype=cash)",
+        "https://www.tetontoyota.com/inventory/new/toyota/highlander-hybrid?years=2026&paymenttype=cash)",
+        "https://service.secureoffersites.com/images/GetEvoxImage?styleid=476785&colorCode=M04&edgecrop=true&angle=01&width=330&vehicletype=Sedan&useoverrides=true)"
+      ]
+    },
+    {
+      "dealer_id": 21,
+      "dealer_name": "ROMEOVILLE TOYOTA",
+      "dealer_code": "12133",
+      "homepage_url": "https://www.romeoville-toyota.com",
+      "markdown_found": true,
+      "markdown_file": "romeoville-toyota.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": null,
+      "sample_urls": []
+    },
+    {
+      "dealer_id": 32,
+      "dealer_name": "ADVANTAGE TOY/RIVER OAKS",
+      "dealer_code": "12159",
+      "homepage_url": "https://www.advantagetoyotariveroaks.com",
+      "markdown_found": true,
+      "markdown_file": "www.advantagetoyotariveroaks.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": null,
+      "sample_urls": []
+    },
+    {
+      "dealer_id": 33,
+      "dealer_name": "TOYOTA OF LINCOLN PARK",
+      "dealer_code": "12161",
+      "homepage_url": "https://www.toyotaoflincolnpark.com",
+      "markdown_found": true,
+      "markdown_file": "www.toyotaoflincolnpark.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": "https://www.toyotaoflincolnpark.com/inventory/new/toyota/land-cruiser?years=2025&paymenttype=cash)",
+      "sample_urls": [
+        "https://www.toyotaoflincolnpark.com/inventory/new/toyota/camry?years=2026&paymenttype=cash)",
+        "https://www.toyotaoflincolnpark.com/inventory/new/toyota/rav4?years=2025&paymenttype=cash)",
+        "https://www.toyotaoflincolnpark.com/inventory/new/toyota/4runner?years=2025&paymenttype=cash)",
+        "https://www.toyotaoflincolnpark.com/inventory/new/toyota/corolla-cross-hybrid?years=2026&paymenttype=cash)",
+        "https://www.toyotaoflincolnpark.com/inventory/new)"
+      ]
+    },
+    {
+      "dealer_id": 37,
+      "dealer_name": "TOYOTA ON EDENS",
+      "dealer_code": "12167",
+      "homepage_url": "https://www.toyotaonedens.com",
+      "markdown_found": true,
+      "markdown_file": "www.toyotaonedens.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": "https://www.toyotaonedens.com/inventory/new/toyota/land-cruiser?years=2025&paymenttype=cash)",
+      "sample_urls": [
+        "https://www.toyotaonedens.com/inventory/new/toyota/prius-plug-in-hybrid?years=2026&paymenttype=cash)",
+        "https://www.toyotaonedens.com/inventory/used)",
+        "https://www.toyotaonedens.com/inventory/used),",
+        "https://www.toyotaonedens.com/inventory/new/toyota/rav4?years=2025&paymenttype=cash)",
+        "https://service.secureoffersites.com/images/GetEvoxImage?styleid=476765&colorCode=795&edgecrop=true&angle=01&width=330&vehicletype=Sedan&useoverrides=true)"
+      ]
+    },
+    {
+      "dealer_id": 46,
+      "dealer_name": "ROYAL SOUTH TOYOTA",
+      "dealer_code": "13045",
+      "homepage_url": "https://www.royalsouthtoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.royalsouthtoyota.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": "https://www.royalsouthtoyota.com/inventory/new/toyota/land-cruiser?years=2025&paymenttype=cash)",
+      "sample_urls": [
+        "https://www.royalsouthtoyota.com/inventory/new/toyota/camry?years=2026&paymenttype=cash)",
+        "https://service.secureoffersites.com/images/GetChromeImage?styleid=464100&vin=3TMLB5JN9SM187981&vehicletype=Truck&edgecrop=true&angle=032&Colorcode=202&useoverrides=true)",
+        "https://www.royalsouthtoyota.com/inventory/new/toyota/corolla-hatchback?years=2026&paymenttype=cash)",
+        "https://www.royalsouthtoyota.com/inventory/used?paymentmin=1&paymentmax=25000",
+        "https://www.royalsouthtoyota.com/inventory/new/toyota/gr86?years=2026&paymenttype=cash)"
+      ]
+    },
+    {
+      "dealer_id": 78,
+      "dealer_name": "TOYOTA OF BOWLING GREEN",
+      "dealer_code": "16042",
+      "homepage_url": "https://www.toyotaofbowlinggreen.com",
+      "markdown_found": true,
+      "markdown_file": "www.toyotaofbowlinggreen.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": null,
+      "sample_urls": [
+        "https://service.secureoffersites.com/images/GetEvoxImage?styleid=464111&colorCode=1J9&crop=true&angle=01&width=500&genericcolor=black&vehicletype=Truck&useoverrides=true)",
+        "https://www.toyotaofbowlinggreen.com/research-models/2026/toyota/crown)",
+        "https://service.secureoffersites.com/images/GetEvoxImage?styleid=464111&edgecrop=true&angle=032&vehicletype=Truck&vin=3TMLB5JN7SM196436&Colorcode=1J9&useoverrides=true)",
+        "https://service.secureoffersites.com/images/GetEvoxImage?styleid=476768&colorCode=040&crop=true&angle=01&width=500&genericcolor=black&vehicletype=Sedan&useoverrides=true)",
+        "https://www.toyotaofbowlinggreen.com/inventory/new/toyota/rav4"
+      ]
+    },
+    {
+      "dealer_id": 80,
+      "dealer_name": "TOYOTA SOUTH",
+      "homepage_url": "https://www.southtoyota.com",
+      "markdown_found": false,
+      "backend_type": null
+    },
+    {
+      "dealer_id": 83,
+      "dealer_name": "WALTERS TOYOTA",
+      "dealer_code": "16055",
+      "homepage_url": "https://www.walterstoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.walterstoyota.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": null,
+      "sample_urls": [
+        "https://service.secureoffersites.com/images/GetEvoxImage?styleid=456983&colorCode=2UF&edgecrop=true&angle=01&width=330&vehicletype=Sedan&useoverrides=true)",
+        "https://www.walterstoyota.com/inventory/new/toyota/sienna?years=2025&paymenttype=cash)",
+        "https://www.walterstoyota.com/inventory/new/toyota/camry?years=2026&paymenttype=cash)",
+        "https://www.walterstoyota.com/inventory/used)",
+        "https://www.walterstoyota.com/inventory/new/toyota/grand-highlander?years=2026&paymenttype=cash)"
+      ]
+    },
+    {
+      "dealer_id": 91,
+      "dealer_name": "JIM COLEMAN TOYOTA",
+      "dealer_code": "19045",
+      "homepage_url": "https://www.jimcolemantoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.jimcolemantoyota.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": null,
+      "sample_urls": [
+        "https://www.jimcolemantoyota.com/inventory/used",
+        "https://www.jimcolemantoyota.com/research-models/2026/toyota/camry)",
+        "https://www.jimcolemantoyota.com/Inventory",
+        "https://www.jimcolemantoyota.com/inventory/cpo",
+        "https://service.secureoffersites.com/images/GetEvoxImage?styleid=476794&colorCode=D10&edgecrop=true&angle=01&width=330&vehicletype=SUV&useoverrides=true)"
+      ]
+    },
+    {
+      "dealer_id": 103,
+      "dealer_name": "JAFFARIAN TOYOTA",
+      "homepage_url": "https://www.jaffariantoyota.com",
+      "markdown_found": false,
+      "backend_type": null
+    },
+    {
+      "dealer_id": 117,
+      "dealer_name": "RIGHT TOYOTA",
+      "dealer_code": "2044",
+      "homepage_url": "https://www.righttoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.righttoyota.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": "https://www.righttoyota.com/research-models/2026/toyota/land-cruiser)",
+      "sample_urls": [
+        "https://www.righttoyota.com/research-models/2024/toyota/rav4-prime)",
+        "https://www.righttoyota.com/research-models/2025/toyota/bz4x)",
+        "https://www.righttoyota.com/research-models/2025/toyota/4runner)",
+        "https://www.righttoyota.com/research-models/2025/toyota/highlander)",
+        "https://www.righttoyota.com/inventory/new"
+      ]
+    },
+    {
+      "dealer_id": 126,
+      "dealer_name": "LAFONTAINE TOYOTA",
+      "dealer_code": "21061",
+      "homepage_url": "https://www.lafontainetoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.lafontainetoyota.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": null,
+      "sample_urls": [
+        "http://www.lafontainetoyota.com/inventory/used",
+        "https://www.lafontainetoyota.com/inventory/cpo)",
+        "https://service.secureoffersites.com/images/GetEvoxImage?styleid=477266&colorCode=1F7&crop=true&angle=01&width=500&vehicletype=Sedan&useoverrides=true)",
+        "https://service.secureoffersites.com/images/GetLibraryImage?fileNameOrId=98182&Width=0&Height=0&type=webp&quality=85)](https://www.lafontainetoyota.com/reserve-your-vehicle)",
+        "https://www.lafontainetoyota.com/inventory/used)"
+      ]
+    },
+    {
+      "dealer_id": 147,
+      "dealer_name": "MAPLEWOOD TOYOTA",
+      "dealer_code": "22035",
+      "homepage_url": "https://www.maplewoodtoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.maplewoodtoyota.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": "https://www.maplewoodtoyota.com/inventory/new/toyota/land-cruiser?years=2026&paymenttype=cash)",
+      "sample_urls": [
+        "https://www.maplewoodtoyota.com/inventory/used",
+        "https://www.maplewoodtoyota.com/inventory/new/toyota/grand-highlander?years=2026&paymenttype=cash)",
+        "https://www.maplewoodtoyota.com/inventory/used)",
+        "https://www.maplewoodtoyota.com/inventory/new/toyota/tundra?years=2026&paymenttype=cash)",
+        "https://www.maplewoodtoyota.com/inventory/new/toyota/land-cruiser?years=2026&paymenttype=cash)"
+      ]
+    },
+    {
+      "dealer_id": 154,
+      "dealer_name": "INVER GROVE TOYOTA",
+      "dealer_code": "22053",
+      "homepage_url": "https://www.invergrovetoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.invergrovetoyota.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": "https://www.invergrovetoyota.com/research-models/2026/toyota/land-cruiser)",
+      "sample_urls": [
+        "https://www.invergrovetoyota.com/specials/vehicle-specials)",
+        "https://www.invergrovetoyota.com/inventory/new/toyota/rav4-plug-in-hybrid?years=2025&paymenttype=cash)",
+        "https://www.invergrovetoyota.com/research-models/2026/toyota/grand-highlander)",
+        "https://www.invergrovetoyota.com/research-models/2026/toyota/land-cruiser)",
+        "https://service.secureoffersites.com/images/GetEvoxImage?styleid=464100&edgecrop=true&angle=032&vehicletype=Truck&vin=3TMLB5JN2SM184498&Colorcode=8W7&useoverrides=true)"
+      ]
+    },
+    {
+      "dealer_id": 200,
+      "dealer_name": "PAUL MILLER TOY/CALDWELL",
+      "dealer_code": "29107",
+      "homepage_url": "https://www.paulmillertoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.paulmillertoyota.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": "https://www.paulmillertoyota.com/research-models/2026/toyota/land-cruiser)",
+      "sample_urls": [
+        "https://www.paulmillertoyota.com/inventory/new/toyota/corolla?years=2025&paymenttype=cash)",
+        "https://www.paulmillertoyota.com/inventory/new/toyota/sequoia?years=2025&paymenttype=cash)",
+        "https://www.paulmillertoyota.com/inventory/new/toyota?paymenttype=cash&fueltypes=gasoline&intransit=true&instock=true&inproduction=true)",
+        "https://www.paulmillertoyota.com/inventory)",
+        "https://www.paulmillertoyota.com/inventory/new/toyota/grand-highlander-hybrid?years=2026&paymenttype=cash)"
+      ]
+    },
+    {
+      "dealer_id": 208,
+      "dealer_name": "HATCH TOYOTA STATELINE",
+      "dealer_code": "30047",
+      "homepage_url": "https://www.hatchtoyotastateline.com",
+      "markdown_found": true,
+      "markdown_file": "www.hatchtoyotastateline.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": null,
+      "sample_urls": [
+        "https://www.hatchtoyotastateline.com/research-models/2024/toyota/prius-prime)",
+        "https://www.hatchtoyotastateline.com/inventory/new/toyota/corolla?years=2026&paymenttype=cash)",
+        "https://www.hatchtoyotastateline.com/inventory/new/toyota/corolla-hatchback?years=2026&paymenttype=cash)",
+        "https://www.hatchtoyotastateline.com/inventory/new/toyota/rav4-plug-in-hybrid?years=2025&paymenttype=cash)",
+        "https://www.hatchtoyotastateline.com/inventory/new/toyota/camry?years=2026&paymenttype=cash)"
+      ]
+    },
+    {
+      "dealer_id": 229,
+      "dealer_name": "RIVERA TOYOTA OF MT KISCO",
+      "dealer_code": "31185",
+      "homepage_url": "https://www.riveratoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.riveratoyota.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": "https://www.riveratoyota.com/inventory/new/toyota/land-cruiser?years=2025&paymenttype=cash)",
+      "sample_urls": [
+        "https://www.riveratoyota.com/inventory/new/toyota/camry?years=2025&paymenttype=cash)",
+        "https://service.secureoffersites.com/images/GetEvoxImage?styleid=477266&colorCode=218&edgecrop=true&angle=01&width=330&vehicletype=Sedan&useoverrides=true)",
+        "https://www.riveratoyota.com/inventory/new/toyota/tacoma-i-force-max?years=2025&paymenttype=cash)",
+        "https://www.riveratoyota.com/inventory/used",
+        "https://www.riveratoyota.com/inventory/new/toyota/prius-plug-in-hybrid?years=2025&paymenttype=cash)"
+      ]
+    },
+    {
+      "dealer_id": 242,
+      "dealer_name": "JOSEPH TOYOTA CINCINNATI",
+      "dealer_code": "34089",
+      "homepage_url": "https://www.josephtoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.josephtoyota.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": null,
+      "sample_urls": []
+    },
+    {
+      "dealer_id": 243,
+      "dealer_name": "BRUNSWICK TOYOTA",
+      "homepage_url": "https://www.brunswick-toyota.com",
+      "markdown_found": false,
+      "backend_type": null
+    },
+    {
+      "dealer_id": 250,
+      "dealer_name": "TOYOTA OF BOARDMAN",
+      "dealer_code": "34122",
+      "homepage_url": "https://www.toyotaofboardman.com",
+      "markdown_found": true,
+      "markdown_file": "www.toyotaofboardman.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": null,
+      "sample_urls": [
+        "https://www.toyotaofboardman.com/research-models/2026/toyota/corolla)",
+        "https://www.toyotaofboardman.com/specials/vehicle-specials)",
+        "https://www.toyotaofboardman.com/research-models/2025/toyota/gr-corolla)",
+        "https://www.toyotaofboardman.com/inventory/used?paymentmin=1&paymentmax=15000)",
+        "https://www.toyotaofboardman.com/research-models/2026/toyota/camry)"
+      ]
+    },
+    {
+      "dealer_id": 268,
+      "dealer_name": "COLUMBIA GORGE TOYOTA",
+      "dealer_code": "36104",
+      "homepage_url": "https://www.columbiagorgetoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.columbiagorgetoyota.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": "https://www.columbiagorgetoyota.com/inventory/new/toyota/land-cruiser?years=2026&paymenttype=cash)",
+      "sample_urls": [
+        "https://www.columbiagorgetoyota.com/inventory/used)",
+        "https://www.columbiagorgetoyota.com/inventory/new/toyota/tundra?years=2026&paymenttype=cash)",
+        "https://www.columbiagorgetoyota.com/inventory/new/toyota/sequoia?years=2026&paymenttype=cash)",
+        "https://www.columbiagorgetoyota.com/inventory/new/toyota/corolla?years=2026&paymenttype=cash)",
+        "https://www.columbiagorgetoyota.com/inventory/used"
+      ]
+    },
+    {
+      "dealer_id": 281,
+      "dealer_name": "TOYOTA OF ERIE",
+      "dealer_code": "37195",
+      "homepage_url": "https://www.toyotaoferie.com",
+      "markdown_found": true,
+      "markdown_file": "www.toyotaoferie.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": null,
+      "sample_urls": [
+        "https://www.toyotaoferie.com/research-models/2026/toyota/crown)",
+        "https://www.toyotaoferie.com/research-models/2026/toyota/corolla-hatchback)",
+        "https://www.toyotaoferie.com/research-models/2025/toyota/gr-corolla)",
+        "https://www.toyotaoferie.com/inventory/used",
+        "https://www.toyotaoferie.com/inventory/new"
+      ]
+    },
+    {
+      "dealer_id": 296,
+      "dealer_name": "HANSEL TOYOTA",
+      "dealer_code": "4072",
+      "homepage_url": "https://www.hanseltoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.hanseltoyota.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": null,
+      "sample_urls": [
+        "https://www.hanseltoyota.com/inventory/used",
+        "https://service.secureoffersites.com/images/GetLibraryImage?fileNameOrId=623592)](https://www.hanseltoyota.com/reserve-your-vehicle)",
+        "https://www.hanseltoyota.com/inventory/cpo",
+        "https://www.hanseltoyota.com/inventory/used)",
+        "https://www.hanseltoyota.com/inventory/new/Toyota/tundra?drivetrains=rwd,rear%20wheel%20drive)"
+      ]
+    },
+    {
+      "dealer_id": 298,
+      "dealer_name": "BOB SMITH TOYOTA",
+      "dealer_code": "4094",
+      "homepage_url": "https://www.bobsmithtoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.bobsmithtoyota.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": null,
+      "sample_urls": [
+        "https://www.bobsmithtoyota.com/inventory/new/toyota/prius-plug-in-hybrid?years=2026&paymenttype=cash)",
+        "https://www.bobsmithtoyota.com/research-models/2026/toyota/crown)",
+        "https://www.bobsmithtoyota.com/inventory/used)",
+        "https://www.bobsmithtoyota.com/inventory/cpo",
+        "https://www.bobsmithtoyota.com/inventory/new"
+      ]
+    },
+    {
+      "dealer_id": 300,
+      "dealer_name": "ROBERTS TOYOTA",
+      "dealer_code": "41021",
+      "homepage_url": "https://www.robertstoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.robertstoyota.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": "https://www.robertstoyota.com/research-models/2026/toyota/land-cruiser)",
+      "sample_urls": [
+        "https://www.robertstoyota.com/inventory/new",
+        "https://www.robertstoyota.com/inventory/new)",
+        "https://www.robertstoyota.com/research-models/2026/toyota/grand-highlander)",
+        "https://www.robertstoyota.com/research-models/2026/toyota/corolla-cross)",
+        "https://service.secureoffersites.com/images/GetEvoxImage?styleid=476765&colorCode=795&edgecrop=true&angle=01&vehicletype=Sedan&width=330&useoverrides=true)"
+      ]
+    },
+    {
+      "dealer_id": 317,
+      "dealer_name": "TOYOTA OF GLENDORA",
+      "dealer_code": "4109",
+      "homepage_url": "https://www.toyotaofglendora.com",
+      "markdown_found": true,
+      "markdown_file": "www.toyotaofglendora.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": null,
+      "sample_urls": [
+        "https://service.secureoffersites.com/images/GetEvoxImage?styleid=476765&edgecrop=true&angle=032&vehicletype=Sedan&vin=4T1DAACK1TU44C462&Colorcode=1L7&useoverrides=true)",
+        "https://www.toyotaofglendora.com/research-models/2026/toyota/prius)",
+        "https://service.secureoffersites.com/images/GetEvoxImage?styleid=464139&edgecrop=true&angle=01&width=330&vehicletype=Truck&useoverrides=true&useoverrides=true)",
+        "https://www.toyotaofglendora.com/research-models/2026/toyota/camry)",
+        "https://www.toyotaofglendora.com/inventory/cpo)"
+      ]
+    },
+    {
+      "dealer_id": 329,
+      "dealer_name": "PUTNAM TOYOTA",
+      "dealer_code": "4213",
+      "homepage_url": "https://www.putnamtoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.putnamtoyota.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": null,
+      "sample_urls": []
+    },
+    {
+      "dealer_id": 342,
+      "dealer_name": "MOSSY TOYOTA",
+      "dealer_code": "4278",
+      "homepage_url": "https://www.mossytoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.mossytoyota.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": null,
+      "sample_urls": []
+    },
+    {
+      "dealer_id": 345,
+      "dealer_name": "CHUCK PATTERSON TOYOTA",
+      "homepage_url": "https://www.chuckpattersontoyota.com",
+      "markdown_found": false,
+      "backend_type": null
+    },
+    {
+      "dealer_id": 360,
+      "dealer_name": "TOYOTA CHULA VISTA",
+      "dealer_code": "4353",
+      "homepage_url": "https://www.chulavista-toyota.com",
+      "markdown_found": true,
+      "markdown_file": "chulavista-toyota.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": null,
+      "sample_urls": []
+    },
+    {
+      "dealer_id": 364,
+      "dealer_name": "TOYOTA OF RIVERSIDE",
+      "dealer_code": "4388",
+      "homepage_url": "https://www.toyotaofriverside.com",
+      "markdown_found": true,
+      "markdown_file": "www.toyotaofriverside.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": "https://www.toyotaofriverside.com/inventory/new/toyota/land-cruiser?years=2026&paymenttype=cash)",
+      "sample_urls": [
+        "https://www.toyotaofriverside.com/inventory/used)",
+        "https://www.toyotaofriverside.com/inventory)",
+        "https://www.toyotaofriverside.com/research-models/2023/toyota/mirai)",
+        "https://www.toyotaofriverside.com/research-models/2025/toyota/gr-corolla)",
+        "https://www.toyotaofriverside.com/inventory/new)"
+      ]
+    },
+    {
+      "dealer_id": 369,
+      "dealer_name": "MANHATTAN BEACH TOYOTA",
+      "dealer_code": "4508",
+      "homepage_url": "https://www.manhattanbeachtoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.manhattanbeachtoyota.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": null,
+      "sample_urls": []
+    },
+    {
+      "dealer_id": 370,
+      "dealer_name": "LOYALTY TOYOTA",
+      "homepage_url": "https://www.loyaltytoyota.com",
+      "markdown_found": false,
+      "backend_type": null
+    },
+    {
+      "dealer_id": 378,
+      "dealer_name": "KOONS TOYOTA TYSONS",
+      "homepage_url": "https://www.koonstysonstoyota.com",
+      "markdown_found": false,
+      "backend_type": null
+    },
+    {
+      "dealer_id": 385,
+      "dealer_name": "TOYOTA OF PUYALLUP",
+      "dealer_code": "46042",
+      "homepage_url": "https://www.toyotaofpuyallup.com",
+      "markdown_found": true,
+      "markdown_file": "www.toyotaofpuyallup.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": "https://www.toyotaofpuyallup.com/inventory/new/toyota/land-cruiser?years=2026&paymenttype=cash)",
+      "sample_urls": [
+        "https://www.toyotaofpuyallup.com/inventory/new/toyota/sequoia?years=2026&paymenttype=cash)",
+        "https://www.toyotaofpuyallup.com/inventory/new/toyota/highlander-hybrid?years=2026&paymenttype=cash)",
+        "https://www.toyotaofpuyallup.com/inventory/new/toyota/tundra?years=2025&paymenttype=cash)",
+        "https://www.toyotaofpuyallup.com/specials/vehicle-specials)",
+        "https://www.toyotaofpuyallup.com/inventory/new/toyota/land-cruiser?years=2026&paymenttype=cash)"
+      ]
+    },
+    {
+      "dealer_id": 388,
+      "dealer_name": "VANCOUVER TOYOTA",
+      "dealer_code": "46071",
+      "homepage_url": "https://www.vancouvertoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.vancouvertoyota.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": null,
+      "sample_urls": [
+        "https://www.vancouvertoyota.com/inventory/used)",
+        "https://www.vancouvertoyota.com/inventory/new",
+        "https://www.vancouvertoyota.com/Inventory",
+        "https://www.vancouvertoyota.com/research-models/2026/toyota/corolla-hatchback)",
+        "https://www.vancouvertoyota.com/#power-search)"
+      ]
+    },
+    {
+      "dealer_id": 391,
+      "dealer_name": "TOYOTA OF SEATTLE",
+      "dealer_code": "46086",
+      "homepage_url": "https://www.toyotaofseattle.com",
+      "markdown_found": true,
+      "markdown_file": "www.toyotaofseattle.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": "https://www.toyotaofseattle.com/inventory/new/toyota/land-cruiser?years=2026&paymenttype=cash)",
+      "sample_urls": [
+        "https://service.secureoffersites.com/images/GetEvoxImage?styleid=477269&colorCode=1K3&edgecrop=true&angle=01&vehicletype=Sedan&width=330&useoverrides=true)",
+        "https://service.secureoffersites.com/images/GetEvoxImage?styleid=479088&colorCode=218&edgecrop=true&angle=01&vehicletype=Sedan&width=330&useoverrides=true)",
+        "https://www.toyotaofseattle.com/inventory/new/toyota/rav4-plug-in-hybrid?years=2025&paymenttype=cash)",
+        "https://www.toyotaofseattle.com/specials/vehicle-specials)",
+        "https://service.secureoffersites.com/images/GetEvoxImage?styleid=476803&colorCode=D11&edgecrop=true&angle=01&vehicletype=SUV&width=330&useoverrides=true)"
+      ]
+    },
+    {
+      "dealer_id": 400,
+      "dealer_name": "COLVILLE TOYOTA",
+      "dealer_code": "46106",
+      "homepage_url": "https://www.colvilletoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.colvilletoyota.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": "https://www.colvilletoyota.com/inventory/new/toyota/land-cruiser?years=2026&paymenttype=cash)",
+      "sample_urls": [
+        "https://service.secureoffersites.com/images/GetEvoxImage?styleid=464100&edgecrop=true&angle=032&vehicletype=Truck&vin=3TMLB5JN5SM191574&Colorcode=1L7&useoverrides=true)",
+        "https://www.colvilletoyota.com/inventory/new/toyota/gr86?years=2025&paymenttype=cash)",
+        "https://www.colvilletoyota.com/inventory/new/toyota/rav4-hybrid,rav4,rav4-prime?paymenttype=cash&sorttype=priceltoh&intransit=true&instock=true&inproduction=true",
+        "https://www.colvilletoyota.com/inventory/new/toyota/camry?paymenttype=cash&intransit=true&instock=true&inproduction=true",
+        "https://www.colvilletoyota.com/inventory/new/toyota/camry?paymenttype=cash&intransit=true&instock=true&inproduction=true),"
+      ]
+    },
+    {
+      "dealer_id": 418,
+      "dealer_name": "TOYOTA OF DOWNTOWN LA",
+      "dealer_code": "4739",
+      "homepage_url": "https://www.toyotaofdowntownla.com",
+      "markdown_found": true,
+      "markdown_file": "www.toyotaofdowntownla.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": "https://www.toyotaofdowntownla.com/inventory/new/toyota/land-cruiser),",
+      "sample_urls": [
+        "https://www.toyotaofdowntownla.com/Inventory",
+        "https://www.toyotaofdowntownla.com/inventory",
+        "https://www.toyotaofdowntownla.com/inventory/new",
+        "https://www.toyotaofdowntownla.com/inventory/new/toyota/4runner?years=2025&paymenttype=cash)",
+        "https://www.toyotaofdowntownla.com/inventory/new/toyota/sequoia"
+      ]
+    },
+    {
+      "dealer_id": 434,
+      "dealer_name": "UMANSKY TOYOTA",
+      "dealer_code": "48072",
+      "homepage_url": "https://www.umanskytoyota.com",
+      "markdown_found": true,
+      "markdown_file": "www.umanskytoyota.com_.md",
+      "backend_type": "UNKNOWN",
+      "confidence": 0.0,
+      "indicators": [],
+      "variant": "",
+      "land_cruiser_url": "https://www.umanskytoyota.com/inventory/new/toyota/land-cruiser?years=2026&paymenttype=cash)",
+      "sample_urls": [
+        "https://www.umanskytoyota.com/inventory/new/toyota/corolla-cross-hybrid?years=2026&paymenttype=cash)",
+        "https://www.umanskytoyota.com/inventory/new/toyota/crown?years=2026&paymenttype=cash)",
+        "https://www.umanskytoyota.com/inventory/new/toyota/corolla-hatchback?years=2026&paymenttype=cash)",
+        "https://www.umanskytoyota.com/inventory/new/toyota/bz?years=2026&paymenttype=cash)",
+        "https://www.umanskytoyota.com/inventory/new/toyota/corolla?years=2025&paymenttype=cash)"
+      ]
+    }
+  ],
+  "summary": {
+    "total_unknown": 121,
+    "newly_detected": 48,
+    "still_unknown": 41,
+    "backend_breakdown": {
+      "DEALER_SOCKET": 48
+    }
+  }
+}

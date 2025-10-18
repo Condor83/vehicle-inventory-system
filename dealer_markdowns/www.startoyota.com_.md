@@ -1,0 +1,656 @@
+---
+url: "https://www.startoyota.com/"
+title: "Star Toyota of Bayside: Toyota Dealer serving Flushing"
+---
+
+## Welcome to Star Toyota of Bayside
+
+[![ALT_FUEL_WARRANTY desktop](https://di-uploads-development.dealerinspire.com/startoyotaofbayside/redevelopment0120/uploads/2020/01/ALT_FUEL_WARRANTY_HP_MARQUEE1500.jpg)](https://www.startoyota.com/alternative-fuel/)
+
+[![r2_StarToyota_TradeSlides_DEC21](https://di-uploads-pod18.dealerinspire.com/startoyotaofbayside/uploads/2021/12/r2_StarToyota_TradeSlides_DEC21.jpg)](https://www.startoyota.com/value-your-trade/)
+
+[![](https://di-uploads-pod18.dealerinspire.com/startoyotaofbayside/uploads/2021/12/StarToyota_LeaseSlides_DEC212.jpg)](https://www.startoyota.net/lease-return/)
+
+![Toyota, Tire Event](https://static.tdap.toyota.com/CAMPublic/d/asset/Central-Atlantic-Toyota-Chicago-Region-Connecticut-Denver-Gold-Coast-Greater-New-York-Inland-Northwest-Kansas-City-Region-New-England-Toyota-Dealers-Northern-California-Northwest-Phoenix-Valley-Portland-Metro-San-Diego-Metro-Southern-California-Tri-East-Tri-West-Up-State-Western-Washington/October-2025-NAT-Tire-Event/October-2025-NAT-Tire-Event/1920/614/10-25_01_BOS10-CAT10-CHI10-CON10-DVR10-GNY10-GOC10-INW10-KAC10-NCA10-NWT10-PHX10-PTL10-SND10-SOC10-TRE10-TRI10-UST10-WWN10-October-2025-NAT-Tire-Event_1920x614_3770_All-Models_R_xta.jpeg)
+
+[![Toyota, RAV4, Camry](https://static.tdap.toyota.com/CAMPublic/d/asset/Connecticut-Greater-New-York-Up-State/October-2025-GNYUNYCT-RAV4-and-Camry/October-2025-GNYUNYCT-RAV4-and-Camry/1920/614/10-25_01_Connecticut-Greater-New-York-Up-State-October-2025-GNYUNYCT-RAV4-and-Camry_1920x614_d35f_Camry-RAV4_R_xta.jpeg)](https://www.startoyota.com/new-vehicles/camry)
+
+[![Artboard 1](https://di-uploads-pod18.dealerinspire.com/startoyotaofbayside/uploads/2021/05/Artboard-1.png)](https://secure.cityharvest.org/site/TR/SkipLunch/General?team_id=3370&pg=team&fr_id=1170)
+
+[![SmartPath Banner](https://di-uploads-pod18.dealerinspire.com/startoyotaofbayside/uploads/2022/03/SmartPath-Tacoma-Asset-960x299-1.jpg)](https://smartpath.startoyota.com/inventory?dealerCd=31144&source=t3)
+
+[![1920&#215;614](https://di-uploads-pod18.dealerinspire.com/startoyotaofbayside/uploads/2023/11/1920x614.jpg)](https://www.startoyota.com/service/ "Toyota Service Center")
+
+[![ALT_FUEL_WARRANTY desktop](https://di-uploads-development.dealerinspire.com/startoyotaofbayside/redevelopment0120/uploads/2020/01/ALT_FUEL_WARRANTY_HP_MARQUEE1500.jpg)](https://www.startoyota.com/alternative-fuel/)
+
+[![r2_StarToyota_TradeSlides_DEC21](https://di-uploads-pod18.dealerinspire.com/startoyotaofbayside/uploads/2021/12/r2_StarToyota_TradeSlides_DEC21.jpg)](https://www.startoyota.com/value-your-trade/)
+
+[**Smart Path**](https://smartpath.startoyota.com/how-it-works?dealerCd=31144&source=t3&zipcode=11361)
+
+[**Schedule Service**](https://www.startoyota.com/service/schedule-service/)
+
+[**Offers & Incentives**](https://www.startoyota.com/offers-incentives/)
+
+[**New Inventory**](https://www.startoyota.com/new-vehicles/)
+
+[**Pre-Owned Inventory**](https://www.startoyota.com/used-vehicles/)
+
+## Our Vehicles  Select a Vehicle to Browse Our Inventory
+
+- [Cars & Minivan](https://www.startoyota.com/#)
+- [Trucks](https://www.startoyota.com/#)
+- [Crossovers & SUVs](https://www.startoyota.com/#)
+- [Electrified](https://www.startoyota.com/#)
+
+[![Toyota Crown](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/2026-toyota-crown.png)\\
+\\
+Toyota Crown\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/toyota-crown/)
+
+[![Prius Plug-In Hybrid](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/prius-plug-in-hybrid.png)\\
+\\
+Prius Plug-In Hybrid\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/prius-plugin-hybrid/)
+
+[![Prius](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/prius.png)\\
+\\
+Prius\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/prius/)
+
+[![GR Corolla](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/gr-corolla.png)\\
+\\
+GR Corolla\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/gr-corolla/)
+
+[![Corolla](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/corolla.png)\\
+\\
+Corolla\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/corolla/)
+
+[![Corolla Hybrid](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/corolla-hybrid.png)\\
+\\
+Corolla Hybrid\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/corolla-hybrid/)
+
+[![Corolla Hatchback](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/corolla-hatchback.png)\\
+\\
+Corolla Hatchback\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/corolla-hatchback/)
+
+[![Camry](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/camry.png)\\
+\\
+Camry\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/camry/)
+
+[![GR86](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/gr86.png)\\
+\\
+GR86\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/gr86/)
+
+[![GR Supra](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/gr-supra.png)\\
+\\
+GR Supra\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/gr-supra/)
+
+[![Sienna](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/sienna.png)\\
+\\
+Sienna\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/sienna/)
+
+[![Tacoma](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/tacoma.png)\\
+\\
+Tacoma\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/tacoma/)
+
+[![Tacoma i-FORCE MAX](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/tacoma-i-force-max.png)\\
+\\
+Tacoma i-FORCE MAX\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/tacoma-i-force-max/)
+
+[![Tundra](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/tundra.png)\\
+\\
+Tundra\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/tundra/)
+
+[![Tundra i-FORCE MAX](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/tundra-i-force-max.png)\\
+\\
+Tundra i-FORCE MAX\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/tundra-i-force-max/)
+
+[![Highlander](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/highlander.png)\\
+\\
+Highlander\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/highlander/)
+
+[![bZ4X](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/bz4x.png)\\
+\\
+bZ4X\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/bz4x/)
+
+[![Land Cruiser](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/2026-land-cruiser.png)\\
+\\
+Land Cruiser\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/land-cruiser/)
+
+[![RAV4](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/rav4.png)\\
+\\
+RAV4\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/rav4/)
+
+[![RAV4 Hybrid](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/rav4-hybrid.png)\\
+\\
+RAV4 Hybrid\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/rav4-hybrid/)
+
+[![Highlander Hybrid](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/highlander-hybrid.png)\\
+\\
+Highlander Hybrid\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/highlander-hybrid/)
+
+[![Grand Highlander](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/2026-grand-highlander.png)\\
+\\
+Grand Highlander\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/grand-highlander/)
+
+[![Sequoia](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/sequoia.png)\\
+\\
+Sequoia\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/sequoia/)
+
+[![4Runner](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/4runner.png)\\
+\\
+4Runner\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/4runner/)
+
+[![RAV4 Plug-In Hybrid](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/rav4-plug-in-hybrid.png)\\
+\\
+RAV4 Plug-In Hybrid\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/rav4-plugin-hybrid/)
+
+[![Grand Highlander Hybrid](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/grand-highlander-hybrid.png)\\
+\\
+Grand Highlander Hybrid\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/grand-highlander-hybrid/)
+
+[![Corolla Cross](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/corolla-cross.png)\\
+\\
+Corolla Cross\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/corolla-cross/)
+
+[![Corolla Cross Hybrid](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/corolla-cross-hybrid.png)\\
+\\
+Corolla Cross Hybrid\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/corolla-cross-hybrid/)
+
+[![Crown Signia](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/crown-signia.png)\\
+\\
+Crown Signia\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/toyota-crown-signia/)
+
+[![4Runner i-FORCE MAX](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/4runner-i-force-max.png)\\
+\\
+4Runner i-FORCE MAX\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/4runner-i-force-max/)
+
+[![Highlander Hybrid](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/highlander-hybrid.png)\\
+\\
+Highlander Hybrid\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/highlander-hybrid/)
+
+[![Grand Highlander Hybrid](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/grand-highlander-hybrid.png)\\
+\\
+Grand Highlander Hybrid\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/grand-highlander-hybrid/)
+
+[![RAV4 Hybrid](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/rav4-hybrid.png)\\
+\\
+RAV4 Hybrid\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/rav4-hybrid/)
+
+[![Prius](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/prius.png)\\
+\\
+Prius\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/prius/)
+
+[![Land Cruiser](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/land-cruiser.png)\\
+\\
+Land Cruiser\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/land-cruiser/)
+
+[![bZ4X](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/bz4x.png)\\
+\\
+bZ4X\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/bz4x/)
+
+[![Prius Plug-In Hybrid](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/prius-plug-in-hybrid.png)\\
+\\
+Prius Plug-In Hybrid\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/prius-plugin-hybrid/)
+
+[![RAV4 Plug-In Hybrid](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/rav4-plug-in-hybrid.png)\\
+\\
+RAV4 Plug-In Hybrid\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/rav4-plugin-hybrid/)
+
+[![Corolla Hybrid](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/corolla-hybrid.png)\\
+\\
+Corolla Hybrid\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/corolla-hybrid/)
+
+[![Camry](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/camry-hybrid.png)\\
+\\
+Camry\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/camry/)
+
+[![Corolla Cross Hybrid](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/corolla-cross-hybrid.png)\\
+\\
+Corolla Cross Hybrid\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/corolla-cross-hybrid/)
+
+[![Tacoma i-FORCE MAX](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/tacoma-i-force-max.png)\\
+\\
+Tacoma i-FORCE MAX\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/tacoma-i-force-max/)
+
+[![Toyota Crown](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/toyota-crown.png)\\
+\\
+Toyota Crown\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/toyota-crown/)
+
+[![Tundra i-FORCE MAX](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/tundra-i-force-max.png)\\
+\\
+Tundra i-FORCE MAX\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/tundra-i-force-max/)
+
+[![Sequoia](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/sequoia.png)\\
+\\
+Sequoia\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/sequoia/)
+
+[![Sienna](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/sienna.png)\\
+\\
+Sienna\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/sienna/)
+
+[![4Runner i-FORCE MAX](https://di-sitebuilder-assets.dealerinspire.com/Toyota/modelImages/standard-angled/4runner-i-force-max.png)\\
+\\
+4Runner i-FORCE MAX\\
+\\
+\\
+in stock\\
+\\
+View Inventory](https://www.startoyota.com/new-vehicles/4runner-i-force-max/)
+
+## A New Way to Buy Your Next Toyota
+
+![Phone Icon](https://di-sitebuilder-assets.dealerinspire.com/Toyota/homepages/smartpath-icon-buy-online-t3.png)
+
+### From the dealership    or from the couch.
+
+SmartPath lets you do as much online (or as little) as you like. Unlike some other outdated car shopping sites, we show you all the actual inventory on the dealer’s lot, with current pricing, so you’ll never miss out on a great deal.
+
+![Offers Tag Icon](https://di-sitebuilder-assets.dealerinspire.com/Toyota/homepages/smartpath-icon-offers-t3.png)
+
+### Best prices,    no surprises.
+
+With SmartPath, you can unlock available savings so the estimate you see online is what you’ll pay at the dealership. Before you even contact us, our payment calculator will show you a line-by-line estimate of your purchase to make sure you’re happy with it.
+
+![Key Icon](https://di-sitebuilder-assets.dealerinspire.com/Toyota/homepages/smartpath-icon-value-trade-t3.png)
+
+### Save time,    shop smart.
+
+SmartPath puts you in control and saves you time! Don’t worry: We’ll still be here if you need us. Whether you buy entirely online or come see us at the dealership, with SmartPath, you’re just a few simple steps away from driving off in your next Toyota.
+
+![](https://di-sitebuilder-assets.dealerinspire.com/Toyota/homepages/content-smartpath-t3-1920x264.jpg)
+
+## Shop your way with SmartPath
+
+[Shop Online](https://smartpath.startoyota.com/how-it-works?dealerCd=31144&source=t3&zipcode=11361)
+
+### Get Directions To Our Dealership.
+
+Submit
+
+
+![Woman in red dress opening driver's side front door](https://di-sitebuilder-assets.s3.amazonaws.com/Toyota/homepages/finance-desktop-t3.jpg)
+
+### Toyota Financing Solutions
+
+Discover seamless financing options tailored for your Toyota journey. Competitive rates, flexible terms, and a straightforward process await—drive home in your dream Toyota today.
+
+[Get Approved](https://www.startoyota.com/finance/apply-for-financing/)
+
+![Close up of Toyota engine](https://di-sitebuilder-assets.s3.amazonaws.com/Toyota/homepages/parts-desktop-t3.jpg)
+
+### Genuine Toyota Parts & Accessories
+
+Elevate your drive with our curated collection of genuine Toyota parts and accessories. Explore personalized enhancements designed to seamlessly integrate with your vehicle, enhancing both style and performance.
+
+[Explore Parts Center](https://www.startoyota.com/parts/)
+
+![a blue suv moving down a street.](https://di-sitebuilder-assets.dealerinspire.com/Toyota/homepages/cpo-desktop-t3.jpg)
+
+![Toyota Certified Pre-Owned](https://dealerinspire-shared-assets.s3.amazonaws.com/public/logos/toyota/toyota-dark-large-cpo-inline-no-space-desktop-logo.png)
+
+Explore reliable and quality-certified pre-owned Toyota vehicles, meticulously inspected to meet our high standards. With enhanced warranties and comprehensive vehicle history reports, our certified pre-owned program ensures the same dependable performance as a new Toyota. Discover peace of mind on the road.
+
+[View Inventory](https://www.startoyota.com/used-vehicles/certified-pre-owned-vehicles/)
+
+![people standing around cars at night](https://di-sitebuilder-assets.s3.amazonaws.com/Toyota/homepages/welcome-dektop-t4.jpg)
+
+# Welcome to Star Toyota of Bayside
+
+Welcome to the all new Star Toyota in Bayside, Queens, New York, one of the leading new car dealers in Queens, NYC. Star Toyota of Bayside has a large selection of [New](https://www.startoyota.com/new-vehicles/), [Pre-Owned](https://www.startoyota.com/used-vehicles/) or [Certified Pre-Owned](https://www.startoyota.com/used-vehicles/certified-pre-owned-vehicles/) Toyota vehicles like the Camry, Corolla,CHR, Avalon, Venza, Matrix, and the Yaris. If you need a little more room Star Toyota has several Trucks and SUV’s to choose from like the Tundra, Tacoma, Rav 4, FJ Cruiser, Highlander, 4Runner, Sequoia and Land Cruiser. Plus, the Toyota Sienna and a huge selection of Toyota Camry Hybrid and Highlander Hybrid models and the groundbreaking Prius are available!
+
+Star Toyota of Bayside has ASE factory-trained technicians that will [service](https://www.startoyota.com/service/) your Toyota vehicle for repairs, [scheduled maintenance](https://www.startoyota.com/service/schedule-service/), oil changes, tire rotations, brake service and much more. Our state-of-the-art facility is located in Bayside, NY, and our highly experienced [staff](https://www.startoyota.com/about-us/staff/) is ready to take care of your Toyota service needs. The Star Toyota [parts department](https://www.startoyota.com/parts/) also located in Bayside, NY, has a large inventory with thousands of Toyota parts, including oil and air filters, to meet your vehicle needs!
+
+[Read More](https://www.startoyota.com/about-us/)
+
+[Open Vehicle Search Modal](https://www.startoyota.com/#ab-modal--vehicle-search)[Open Contact Us Modal](https://www.startoyota.com/#ab-modal--contactUs)
+
+[Search](https://www.startoyota.com/#ab-modal--vehicle-search) [Contact Us](https://www.startoyota.com/#ab-modal--contactUs) [Glovebox](https://www.startoyota.com/glovebox/)
+
+## Menu
+
+## Contact Us
+
+[Service:\\
+\\
+718-353-5666](tel:7183535666) [New Sales:\\
+\\
+718-279-1800](tel:7182791800) [Used Sales:\\
+\\
+718-445-2525](tel:7184452525) [Parts:\\
+\\
+718-359-7454](tel:7183597454) [Main:\\
+\\
+718-279-1800](tel:7182791800) [Financing:\\
+\\
+718-279-1800](tel:7182791800) [Sales:\\
+\\
+718-279-1800](tel:7182791800) [Collision Center:\\
+\\
+718-353-5666](tel:7183535666)
+
+## Search Vehicles
+
+##### Search By Keyword:
+
+Search By Keyword
+
+##### Search By Filters:
+
+All TypesNewUsedCertified Used
+
+All Years202620252024202320222021202020192018201620152014201320122011201020092008200720062005200220001998
+
+All MakesBuickChevroletDodgeHondaHyundaiJaguarLexusLINCOLNNissanToyota
+
+All Models4RunnerAccordAltimaAviatorC-HRCamryChargerCivicCorollaCorolla CrossCorolla HatchbackElantraEnclaveF-TypeGR CorollaGR86Grand HighlanderGrand Highlander HybridHighlanderHighlander HybridPathfinderPilotPriusPrius Plug-in HybridPrius PrimeQuestRAV4RAV4 HybridRAV4 Plug-in HybridRAV4 PrimeRogueRXSiennaSIENNA LESonata HybridTacomaTacoma i-FORCE MAXToyota CrownToyota Crown SigniaTraverseTundraTundra 4WDTundra i-FORCE MAX
+
+Search
+
+## Contact Us
+
+[Service\\
+\\
+718-353-5666](tel:7183535666) [New Sales\\
+\\
+718-279-1800](tel:7182791800) [Used Sales\\
+\\
+718-445-2525](tel:7184452525) [Parts\\
+\\
+718-359-7454](tel:7183597454) [Main\\
+\\
+718-279-1800](tel:7182791800) [Financing\\
+\\
+718-279-1800](tel:7182791800) [Sales\\
+\\
+718-279-1800](tel:7182791800) [Collision Center\\
+\\
+718-353-5666](tel:7183535666)
+
+* * *
+
+205-11 Northern Blvd
+
+
+Bayside, NY 11361
+
+
+[Get Directions](http://maps.google.com/?q=205-11%20Northern%20Blvd%2C%20Bayside%2C%20NY%2011361)
+
+Star Toyota of Bayside 40.7583627,
+ -73.7802878.
+
+Notifications
+
+Capital One - Digital Retail
+
+–
+
+Enter your mobile phone number and someone from Star Toyota of Bayside will respond with a text to your phone right away.
+
+Department
+
+New Car SalesPre-Owned SalesServiceParts
+
+Your Name
+
+Your Mobile Number
+
+By checking this box and clicking "CONNECT" I agree to receive emails, text messages, and phone calls, which may be recorded and/or sent using automated dialing or emailing equipment or software, unless I opt-out from such communications. I also agree to the Terms of Use and Privacy Policy linked below. I understand that my consent to be contacted is not a requirement to purchase any product or service and that I can opt-out at any time. I agree to pay my mobile service provider’s text messaging rates, if applicable.
+
+CONNECT
+
+[Skip and continue](https://www.startoyota.com/)
+
+Value Trade  Live Chat!  Text
+
+Value Trade  Live Chat!  Text
+
+Live
+
+![Smartpath Logo](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='118'%20height='29'%20viewBox='0%200%20118%2029'%3e%3cg%20fill='none'%20fill-rule='evenodd'%3e%3cpath%20fill='%23EB0A1E'%20d='M0%2029L29.291%2029%2029.291%200%200%200z'/%3e%3cg%3e%3cpath%20fill='%23FFF'%20d='M10.134%2012.435c1.02-.407%201.943-2.432%201.943-5.838v-.115c2.847-.386%204.844-1.487%204.928-2.963.649.797%201.022%201.758%201.022%202.872%200%203.216-3.538%205.895-7.893%206.044m-8.66-6.044c0-1.114.374-2.075%201.022-2.872.085%201.476%202.081%202.577%204.929%202.963v.115c0%203.56.912%205.448%201.924%205.838-4.346-.156-7.874-2.833-7.874-6.044m2.222-3.537c.108-.437.762-.945%201.814-1.344C6.65%201.094%207.958.86%209.339.82c-1.02.372-1.636%202.125-1.84%204.2-3.055-.332-4.004-1.35-3.802-2.166M9.75%205.131c-.515%200-.991-.014-1.432-.042.232-1.719.849-2.718%201.433-2.718.584%200%201.2%201%201.432%202.718-.44.028-.917.042-1.433.042m1.529%201.466c0%202.629-.79%203.719-1.528%203.719-.739%200-1.529-1.09-1.529-3.72V6.57c.491.042%201.002.064%201.529.064.526%200%201.037-.022%201.528-.064v.028m4.524-3.743c.203.815-.747%201.833-3.801%202.166-.203-2.075-.819-3.828-1.84-4.2%201.374.04%202.676.272%203.811.683%201.062.401%201.722.912%201.83%201.351M9.751.02C4.252.02.043%202.854.043%206.63c0%203.65%204.102%206.609%209.708%206.609s9.707-2.96%209.707-6.61c0-3.774-4.209-6.609-9.707-6.609'%20transform='translate(5.021%207.457)'/%3e%3cpath%20fill='%23000'%20d='M31.011%2011.45l.574-2.046c.9.688%202.179%201.228%203.407%201.228%201.163%200%201.786-.491%201.786-1.392%200-.9-.72-1.18-2.277-1.752-1.868-.705-3.227-1.49-3.227-3.423%200-2.146%201.638-3.423%204.013-3.423%201.262%200%202.589.36%203.375.802l-.622%201.9c-.77-.442-1.868-.753-2.753-.753-1.065%200-1.77.475-1.77%201.26%200%20.918.918%201.278%202.31%201.786%201.836.671%203.195%201.26%203.195%203.34%200%202.31-1.638%203.62-4.144%203.62-1.426%200-2.835-.425-3.867-1.146M53.964%207.16v5.273h-2.048V7.946c0-1.457-.459-2.145-1.54-2.145-1.114%200-1.835.851-1.835%202.145v4.487h-2.047V7.946c0-1.457-.46-2.145-1.524-2.145-1.147%200-1.835.851-1.835%202.21v4.422h-2.048V4.146h2.048v1.278c.54-.95%201.49-1.458%202.605-1.458%201.36%200%202.244.606%202.605%201.77.54-1.18%201.572-1.77%202.8-1.77%201.852%200%202.819%201.114%202.819%203.194M61.31%209.256V8.7c-2.506.05-3.342.426-3.342%201.327%200%20.655.459%201.064%201.294%201.064%201%200%202.048-.556%202.048-1.834m2.048-2.047v5.224h-2.032v-1.146c-.524.753-1.523%201.327-2.8%201.327-1.623%200-2.688-.934-2.688-2.473%200-1.933%201.704-2.653%205.472-2.703v-.163c0-.983-.573-1.605-1.835-1.605-1.114%200-1.982.458-2.588.868l-.475-1.622c.786-.491%201.998-.933%203.424-.933%202.13%200%203.522.982%203.522%203.226M70.836%204.163l-.328%201.965c-.246-.082-.573-.164-.868-.164-1.294%200-1.9.901-1.9%202.555v3.915h-2.032V4.147h2.032v1.326c.475-1.097%201.212-1.507%202.03-1.507.394%200%20.754.082%201.066.197M73.102%209.879V5.866h-1.277v-1.72h1.277V1.821l2.048-.262v2.587h2.245v1.72H75.15V9.6c0%20.786.36%201.147.983%201.147.54%200%201.081-.246%201.425-.443l.328%201.655c-.508.343-1.31.638-2.244.638-1.59%200-2.54-.884-2.54-2.718M85.207%204.507c0-1.36-.901-1.867-2.146-1.867h-1.294V6.52h1.294c1.245%200%202.146-.704%202.146-2.014m2.31%200c0%201.949-1.376%203.848-3.998%203.848h-1.752v4.078h-2.212V.806h3.964c2.622%200%203.998%201.654%203.998%203.7M94.102%209.256V8.7c-2.507.05-3.342.426-3.342%201.327%200%20.655.458%201.064%201.294%201.064%201%200%202.048-.556%202.048-1.834m2.047-2.047v5.224h-2.03v-1.146c-.525.753-1.525%201.327-2.802%201.327-1.622%200-2.687-.934-2.687-2.473%200-1.933%201.704-2.653%205.472-2.703v-.163c0-.983-.574-1.605-1.835-1.605-1.114%200-1.982.458-2.589.868l-.475-1.622c.787-.491%201.999-.933%203.424-.933%202.13%200%203.522.982%203.522%203.226M98.84%209.879V5.866h-1.277v-1.72h1.277V1.821l2.048-.262v2.587h2.245v1.72h-2.245V9.6c0%20.786.36%201.147.983%201.147.54%200%201.081-.246%201.425-.443l.328%201.655c-.508.343-1.31.638-2.244.638-1.59%200-2.54-.884-2.54-2.718M112.902%207.16v5.273h-2.047V7.946c0-1.457-.54-2.145-1.688-2.145-1.261%200-2.08.851-2.08%202.21v4.422h-2.048V.118h2.048v5.339c.573-.967%201.605-1.49%202.883-1.49%201.917%200%202.932%201.113%202.932%203.193'%20transform='translate(5.021%207.457)'/%3e%3c/g%3e%3c/g%3e%3c/svg%3e)
+
+Your Toyota, Your Way
+
+Customize Your Payments
+
+Apply for Financing
+
+Finalize Your Purchase
+
+Pick Up or Schedule Delivery
+
+Schedule Service
+
+![Vehicles Image](https://cdn.dg.toyota.com/static/dg-images/toyota/MY25_Vehicles.png)
+
+[Search Inventory](https://smartpath.startoyota.com/inventory?dealerCd=31144&source=t3) [Schedule Service](https://www.startoyota.com/service/schedule-service/)
+
+Or [learn more about SmartPath](https://smartpath.startoyota.com/how-it-works?dealerCd=31144&source=t3)

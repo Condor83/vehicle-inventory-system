@@ -1,0 +1,3040 @@
+[
+  {
+    "dealer_id": 9,
+    "dealer_name": "HILAND TOYOTA",
+    "dealer_code": "12042",
+    "homepage": "https://www.hilandtoyota.com",
+    "backend_type": "CDK_GLOBAL",
+    "models": {
+      "Land Cruiser": {
+        "generated_urls": [
+          {
+            "url": "https://www.hilandtoyota.com/new-inventory/index.htm?make=Toyota&model=Land%20Cruiser&gvBodyStyle=SUV",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "CDK_GLOBAL",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Land Cruiser",
+                "hyphen": "land-cruiser",
+                "underscore": "land_cruiser",
+                "space_plus": "Land+Cruiser",
+                "space_encoded": "Land%20Cruiser",
+                "slug": "land-cruiser",
+                "series": "landcruiser"
+              }
+            }
+          },
+          {
+            "url": "https://www.hilandtoyota.com/new-toyota-land-cruiser/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          },
+          {
+            "url": "https://www.hilandtoyota.com/inventory/land-cruiser/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "inventory-slug"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.hilandtoyota.com/new-inventory/index.htm?make=Toyota&model=Land%20Cruiser&gvBodyStyle=SUV",
+          "confidence": 1.0,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": true,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": true
+          }
+        },
+        "tested_count": 3
+      },
+      "4Runner": {
+        "generated_urls": [
+          {
+            "url": "https://www.hilandtoyota.com/new-inventory/index.htm?make=Toyota&model=4Runner&gvBodyStyle=SUV",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "CDK_GLOBAL",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "4Runner",
+                "hyphen": "4runner",
+                "underscore": "4runner",
+                "space_plus": "4Runner",
+                "space_encoded": "4Runner",
+                "slug": "4runner",
+                "series": "4runner"
+              }
+            }
+          },
+          {
+            "url": "https://www.hilandtoyota.com/new-toyota-4runner/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          },
+          {
+            "url": "https://www.hilandtoyota.com/inventory/4runner/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "inventory-slug"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.hilandtoyota.com/new-inventory/index.htm?make=Toyota&model=4Runner&gvBodyStyle=SUV",
+          "confidence": 0.8,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": false,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": true
+          }
+        },
+        "tested_count": 3
+      },
+      "Camry": {
+        "generated_urls": [
+          {
+            "url": "https://www.hilandtoyota.com/new-inventory/index.htm?make=Toyota&model=Camry&gvBodyStyle=Sedan",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "CDK_GLOBAL",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Camry",
+                "hyphen": "camry",
+                "underscore": "camry",
+                "space_plus": "Camry",
+                "space_encoded": "Camry",
+                "slug": "camry",
+                "series": "camry"
+              }
+            }
+          },
+          {
+            "url": "https://www.hilandtoyota.com/new-toyota-camry/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          },
+          {
+            "url": "https://www.hilandtoyota.com/inventory/camry/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "inventory-slug"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.hilandtoyota.com/new-inventory/index.htm?make=Toyota&model=Camry&gvBodyStyle=Sedan",
+          "confidence": 0.8,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": false,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": true
+          }
+        },
+        "tested_count": 3
+      },
+      "RAV4": {
+        "generated_urls": [
+          {
+            "url": "https://www.hilandtoyota.com/new-inventory/index.htm?make=Toyota&model=RAV4&gvBodyStyle=SUV",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "CDK_GLOBAL",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "RAV4",
+                "hyphen": "rav4",
+                "underscore": "rav4",
+                "space_plus": "RAV4",
+                "space_encoded": "RAV4",
+                "slug": "rav4",
+                "series": "rav4"
+              }
+            }
+          },
+          {
+            "url": "https://www.hilandtoyota.com/new-toyota-rav4/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          },
+          {
+            "url": "https://www.hilandtoyota.com/inventory/rav4/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "inventory-slug"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.hilandtoyota.com/new-inventory/index.htm?make=Toyota&model=RAV4&gvBodyStyle=SUV",
+          "confidence": 0.8,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": false,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": true
+          }
+        },
+        "tested_count": 3
+      }
+    }
+  },
+  {
+    "dealer_id": 35,
+    "dealer_name": "TOYOTA OF FOX LAKE",
+    "dealer_code": "12165",
+    "homepage": "https://www.toyotaoffoxlake.com",
+    "backend_type": "CDK_GLOBAL",
+    "models": {
+      "Land Cruiser": {
+        "generated_urls": [
+          {
+            "url": "https://www.toyotaoffoxlake.com/new-inventory/index.htm?make=Toyota&model=Land%20Cruiser&gvBodyStyle=SUV",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "CDK_GLOBAL",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Land Cruiser",
+                "hyphen": "land-cruiser",
+                "underscore": "land_cruiser",
+                "space_plus": "Land+Cruiser",
+                "space_encoded": "Land%20Cruiser",
+                "slug": "land-cruiser",
+                "series": "landcruiser"
+              }
+            }
+          },
+          {
+            "url": "https://www.toyotaoffoxlake.com/new-toyota-land-cruiser/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          },
+          {
+            "url": "https://www.toyotaoffoxlake.com/inventory/land-cruiser/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "inventory-slug"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.toyotaoffoxlake.com/new-inventory/index.htm?make=Toyota&model=Land%20Cruiser&gvBodyStyle=SUV",
+          "confidence": 1.1,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": true,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      },
+      "4Runner": {
+        "generated_urls": [
+          {
+            "url": "https://www.toyotaoffoxlake.com/new-inventory/index.htm?make=Toyota&model=4Runner&gvBodyStyle=SUV",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "CDK_GLOBAL",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "4Runner",
+                "hyphen": "4runner",
+                "underscore": "4runner",
+                "space_plus": "4Runner",
+                "space_encoded": "4Runner",
+                "slug": "4runner",
+                "series": "4runner"
+              }
+            }
+          },
+          {
+            "url": "https://www.toyotaoffoxlake.com/new-toyota-4runner/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          },
+          {
+            "url": "https://www.toyotaoffoxlake.com/inventory/4runner/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "inventory-slug"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.toyotaoffoxlake.com/new-inventory/index.htm?make=Toyota&model=4Runner&gvBodyStyle=SUV",
+          "confidence": 0.9,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": false,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      },
+      "Camry": {
+        "generated_urls": [
+          {
+            "url": "https://www.toyotaoffoxlake.com/new-inventory/index.htm?make=Toyota&model=Camry&gvBodyStyle=Sedan",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "CDK_GLOBAL",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Camry",
+                "hyphen": "camry",
+                "underscore": "camry",
+                "space_plus": "Camry",
+                "space_encoded": "Camry",
+                "slug": "camry",
+                "series": "camry"
+              }
+            }
+          },
+          {
+            "url": "https://www.toyotaoffoxlake.com/new-toyota-camry/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          },
+          {
+            "url": "https://www.toyotaoffoxlake.com/inventory/camry/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "inventory-slug"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.toyotaoffoxlake.com/new-inventory/index.htm?make=Toyota&model=Camry&gvBodyStyle=Sedan",
+          "confidence": 0.9,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": false,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      },
+      "RAV4": {
+        "generated_urls": [
+          {
+            "url": "https://www.toyotaoffoxlake.com/new-inventory/index.htm?make=Toyota&model=RAV4&gvBodyStyle=SUV",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "CDK_GLOBAL",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "RAV4",
+                "hyphen": "rav4",
+                "underscore": "rav4",
+                "space_plus": "RAV4",
+                "space_encoded": "RAV4",
+                "slug": "rav4",
+                "series": "rav4"
+              }
+            }
+          },
+          {
+            "url": "https://www.toyotaoffoxlake.com/new-toyota-rav4/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          },
+          {
+            "url": "https://www.toyotaoffoxlake.com/inventory/rav4/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "inventory-slug"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.toyotaoffoxlake.com/new-inventory/index.htm?make=Toyota&model=RAV4&gvBodyStyle=SUV",
+          "confidence": 0.9,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": false,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      }
+    }
+  },
+  {
+    "dealer_id": 25,
+    "dealer_name": "ST. CHARLES TOYOTA",
+    "dealer_code": "12138",
+    "homepage": "https://www.bommaritotoyota.net",
+    "backend_type": "DEALER_INSPIRE",
+    "models": {
+      "Land Cruiser": {
+        "generated_urls": [
+          {
+            "url": "https://www.bommaritotoyota.net/new-vehicles/land-cruiser/",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_INSPIRE",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Land Cruiser",
+                "hyphen": "land-cruiser",
+                "underscore": "land_cruiser",
+                "space_plus": "Land+Cruiser",
+                "space_encoded": "Land%20Cruiser",
+                "slug": "land-cruiser",
+                "series": "landcruiser"
+              }
+            }
+          },
+          {
+            "url": "https://www.bommaritotoyota.net/new-vehicles/?_dFR[model][0]=Land%20Cruiser",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_INSPIRE",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Land Cruiser",
+                "hyphen": "land-cruiser",
+                "underscore": "land_cruiser",
+                "space_plus": "Land+Cruiser",
+                "space_encoded": "Land%20Cruiser",
+                "slug": "land-cruiser",
+                "series": "landcruiser"
+              }
+            }
+          },
+          {
+            "url": "https://www.bommaritotoyota.net/new-toyota-land-cruiser/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": null,
+        "tested_count": 3
+      },
+      "4Runner": {
+        "generated_urls": [
+          {
+            "url": "https://www.bommaritotoyota.net/new-vehicles/4runner/",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_INSPIRE",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "4Runner",
+                "hyphen": "4runner",
+                "underscore": "4runner",
+                "space_plus": "4Runner",
+                "space_encoded": "4Runner",
+                "slug": "4runner",
+                "series": "4runner"
+              }
+            }
+          },
+          {
+            "url": "https://www.bommaritotoyota.net/new-vehicles/?_dFR[model][0]=4Runner",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_INSPIRE",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "4Runner",
+                "hyphen": "4runner",
+                "underscore": "4runner",
+                "space_plus": "4Runner",
+                "space_encoded": "4Runner",
+                "slug": "4runner",
+                "series": "4runner"
+              }
+            }
+          },
+          {
+            "url": "https://www.bommaritotoyota.net/new-toyota-4runner/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": null,
+        "tested_count": 3
+      },
+      "Camry": {
+        "generated_urls": [
+          {
+            "url": "https://www.bommaritotoyota.net/new-vehicles/camry/",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_INSPIRE",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Camry",
+                "hyphen": "camry",
+                "underscore": "camry",
+                "space_plus": "Camry",
+                "space_encoded": "Camry",
+                "slug": "camry",
+                "series": "camry"
+              }
+            }
+          },
+          {
+            "url": "https://www.bommaritotoyota.net/new-vehicles/?_dFR[model][0]=Camry",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_INSPIRE",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Camry",
+                "hyphen": "camry",
+                "underscore": "camry",
+                "space_plus": "Camry",
+                "space_encoded": "Camry",
+                "slug": "camry",
+                "series": "camry"
+              }
+            }
+          },
+          {
+            "url": "https://www.bommaritotoyota.net/new-toyota-camry/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": null,
+        "tested_count": 3
+      },
+      "RAV4": {
+        "generated_urls": [
+          {
+            "url": "https://www.bommaritotoyota.net/new-vehicles/rav4/",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_INSPIRE",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "RAV4",
+                "hyphen": "rav4",
+                "underscore": "rav4",
+                "space_plus": "RAV4",
+                "space_encoded": "RAV4",
+                "slug": "rav4",
+                "series": "rav4"
+              }
+            }
+          },
+          {
+            "url": "https://www.bommaritotoyota.net/new-vehicles/?_dFR[model][0]=RAV4",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_INSPIRE",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "RAV4",
+                "hyphen": "rav4",
+                "underscore": "rav4",
+                "space_plus": "RAV4",
+                "space_encoded": "RAV4",
+                "slug": "rav4",
+                "series": "rav4"
+              }
+            }
+          },
+          {
+            "url": "https://www.bommaritotoyota.net/new-toyota-rav4/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": null,
+        "tested_count": 3
+      }
+    }
+  },
+  {
+    "dealer_id": 67,
+    "dealer_name": "MCGRATH TOYOTA IOWA CITY",
+    "dealer_code": "14055",
+    "homepage": "https://www.toyotaiowacity.com",
+    "backend_type": "DEALER_INSPIRE",
+    "models": {
+      "Land Cruiser": {
+        "generated_urls": [
+          {
+            "url": "https://www.toyotaiowacity.com/new-vehicles/land-cruiser/",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_INSPIRE",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Land Cruiser",
+                "hyphen": "land-cruiser",
+                "underscore": "land_cruiser",
+                "space_plus": "Land+Cruiser",
+                "space_encoded": "Land%20Cruiser",
+                "slug": "land-cruiser",
+                "series": "landcruiser"
+              }
+            }
+          },
+          {
+            "url": "https://www.toyotaiowacity.com/new-vehicles/?_dFR[model][0]=Land%20Cruiser",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_INSPIRE",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Land Cruiser",
+                "hyphen": "land-cruiser",
+                "underscore": "land_cruiser",
+                "space_plus": "Land+Cruiser",
+                "space_encoded": "Land%20Cruiser",
+                "slug": "land-cruiser",
+                "series": "landcruiser"
+              }
+            }
+          },
+          {
+            "url": "https://www.toyotaiowacity.com/new-toyota-land-cruiser/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": null,
+        "tested_count": 3
+      },
+      "4Runner": {
+        "generated_urls": [
+          {
+            "url": "https://www.toyotaiowacity.com/new-vehicles/4runner/",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_INSPIRE",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "4Runner",
+                "hyphen": "4runner",
+                "underscore": "4runner",
+                "space_plus": "4Runner",
+                "space_encoded": "4Runner",
+                "slug": "4runner",
+                "series": "4runner"
+              }
+            }
+          },
+          {
+            "url": "https://www.toyotaiowacity.com/new-vehicles/?_dFR[model][0]=4Runner",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_INSPIRE",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "4Runner",
+                "hyphen": "4runner",
+                "underscore": "4runner",
+                "space_plus": "4Runner",
+                "space_encoded": "4Runner",
+                "slug": "4runner",
+                "series": "4runner"
+              }
+            }
+          },
+          {
+            "url": "https://www.toyotaiowacity.com/new-toyota-4runner/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": null,
+        "tested_count": 3
+      },
+      "Camry": {
+        "generated_urls": [
+          {
+            "url": "https://www.toyotaiowacity.com/new-vehicles/camry/",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_INSPIRE",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Camry",
+                "hyphen": "camry",
+                "underscore": "camry",
+                "space_plus": "Camry",
+                "space_encoded": "Camry",
+                "slug": "camry",
+                "series": "camry"
+              }
+            }
+          },
+          {
+            "url": "https://www.toyotaiowacity.com/new-vehicles/?_dFR[model][0]=Camry",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_INSPIRE",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Camry",
+                "hyphen": "camry",
+                "underscore": "camry",
+                "space_plus": "Camry",
+                "space_encoded": "Camry",
+                "slug": "camry",
+                "series": "camry"
+              }
+            }
+          },
+          {
+            "url": "https://www.toyotaiowacity.com/new-toyota-camry/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": null,
+        "tested_count": 3
+      },
+      "RAV4": {
+        "generated_urls": [
+          {
+            "url": "https://www.toyotaiowacity.com/new-vehicles/rav4/",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_INSPIRE",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "RAV4",
+                "hyphen": "rav4",
+                "underscore": "rav4",
+                "space_plus": "RAV4",
+                "space_encoded": "RAV4",
+                "slug": "rav4",
+                "series": "rav4"
+              }
+            }
+          },
+          {
+            "url": "https://www.toyotaiowacity.com/new-vehicles/?_dFR[model][0]=RAV4",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_INSPIRE",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "RAV4",
+                "hyphen": "rav4",
+                "underscore": "rav4",
+                "space_plus": "RAV4",
+                "space_encoded": "RAV4",
+                "slug": "rav4",
+                "series": "rav4"
+              }
+            }
+          },
+          {
+            "url": "https://www.toyotaiowacity.com/new-toyota-rav4/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": null,
+        "tested_count": 3
+      }
+    }
+  },
+  {
+    "dealer_id": 43,
+    "dealer_name": "EVANS TOYOTA",
+    "dealer_code": "13035",
+    "homepage": "https://www.evanstoyota.com",
+    "backend_type": "DEALER_SOCKET",
+    "models": {
+      "Land Cruiser": {
+        "generated_urls": [
+          {
+            "url": "https://www.evanstoyota.com/searchnew.aspx?model=Land%20Cruiser",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_SOCKET",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Land Cruiser",
+                "hyphen": "land-cruiser",
+                "underscore": "land_cruiser",
+                "space_plus": "Land+Cruiser",
+                "space_encoded": "Land%20Cruiser",
+                "slug": "land-cruiser",
+                "series": "landcruiser"
+              }
+            }
+          },
+          {
+            "url": "https://www.evanstoyota.com/search/new-toyota-land-cruiser/?md=306&tp=new",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_SOCKET",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Land Cruiser",
+                "hyphen": "land-cruiser",
+                "underscore": "land_cruiser",
+                "space_plus": "Land+Cruiser",
+                "space_encoded": "Land%20Cruiser",
+                "slug": "land-cruiser",
+                "series": "landcruiser"
+              }
+            }
+          },
+          {
+            "url": "https://www.evanstoyota.com/new-toyota-land-cruiser/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": null,
+        "tested_count": 3
+      },
+      "4Runner": {
+        "generated_urls": [
+          {
+            "url": "https://www.evanstoyota.com/searchnew.aspx?model=4Runner",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_SOCKET",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "4Runner",
+                "hyphen": "4runner",
+                "underscore": "4runner",
+                "space_plus": "4Runner",
+                "space_encoded": "4Runner",
+                "slug": "4runner",
+                "series": "4runner"
+              }
+            }
+          },
+          {
+            "url": "https://www.evanstoyota.com/search/new-toyota-4runner/?md=298&tp=new",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_SOCKET",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "4Runner",
+                "hyphen": "4runner",
+                "underscore": "4runner",
+                "space_plus": "4Runner",
+                "space_encoded": "4Runner",
+                "slug": "4runner",
+                "series": "4runner"
+              }
+            }
+          },
+          {
+            "url": "https://www.evanstoyota.com/new-toyota-4runner/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": null,
+        "tested_count": 3
+      },
+      "Camry": {
+        "generated_urls": [
+          {
+            "url": "https://www.evanstoyota.com/searchnew.aspx?model=Camry",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_SOCKET",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Camry",
+                "hyphen": "camry",
+                "underscore": "camry",
+                "space_plus": "Camry",
+                "space_encoded": "Camry",
+                "slug": "camry",
+                "series": "camry"
+              }
+            }
+          },
+          {
+            "url": "https://www.evanstoyota.com/search/new-toyota-camry/?md=300&tp=new",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_SOCKET",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Camry",
+                "hyphen": "camry",
+                "underscore": "camry",
+                "space_plus": "Camry",
+                "space_encoded": "Camry",
+                "slug": "camry",
+                "series": "camry"
+              }
+            }
+          },
+          {
+            "url": "https://www.evanstoyota.com/new-toyota-camry/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": null,
+        "tested_count": 3
+      },
+      "RAV4": {
+        "generated_urls": [
+          {
+            "url": "https://www.evanstoyota.com/searchnew.aspx?model=RAV4",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_SOCKET",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "RAV4",
+                "hyphen": "rav4",
+                "underscore": "rav4",
+                "space_plus": "RAV4",
+                "space_encoded": "RAV4",
+                "slug": "rav4",
+                "series": "rav4"
+              }
+            }
+          },
+          {
+            "url": "https://www.evanstoyota.com/search/new-toyota-rav4/?md=303&tp=new",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_SOCKET",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "RAV4",
+                "hyphen": "rav4",
+                "underscore": "rav4",
+                "space_plus": "RAV4",
+                "space_encoded": "RAV4",
+                "slug": "rav4",
+                "series": "rav4"
+              }
+            }
+          },
+          {
+            "url": "https://www.evanstoyota.com/new-toyota-rav4/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": null,
+        "tested_count": 3
+      }
+    }
+  },
+  {
+    "dealer_id": 10,
+    "dealer_name": "LOMBARD TOYOTA",
+    "dealer_code": "12074",
+    "homepage": "https://www.oakbrooktoyota.com",
+    "backend_type": "DEALER_SOCKET",
+    "models": {
+      "Land Cruiser": {
+        "generated_urls": [
+          {
+            "url": "https://www.oakbrooktoyota.com/searchnew.aspx?model=Land%20Cruiser",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_SOCKET",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Land Cruiser",
+                "hyphen": "land-cruiser",
+                "underscore": "land_cruiser",
+                "space_plus": "Land+Cruiser",
+                "space_encoded": "Land%20Cruiser",
+                "slug": "land-cruiser",
+                "series": "landcruiser"
+              }
+            }
+          },
+          {
+            "url": "https://www.oakbrooktoyota.com/search/new-toyota-land-cruiser/?md=306&tp=new",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_SOCKET",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Land Cruiser",
+                "hyphen": "land-cruiser",
+                "underscore": "land_cruiser",
+                "space_plus": "Land+Cruiser",
+                "space_encoded": "Land%20Cruiser",
+                "slug": "land-cruiser",
+                "series": "landcruiser"
+              }
+            }
+          },
+          {
+            "url": "https://www.oakbrooktoyota.com/new-toyota-land-cruiser/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.oakbrooktoyota.com/searchnew.aspx?model=Land%20Cruiser",
+          "confidence": 1.0,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": true,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": true
+          }
+        },
+        "tested_count": 3
+      },
+      "4Runner": {
+        "generated_urls": [
+          {
+            "url": "https://www.oakbrooktoyota.com/searchnew.aspx?model=4Runner",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_SOCKET",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "4Runner",
+                "hyphen": "4runner",
+                "underscore": "4runner",
+                "space_plus": "4Runner",
+                "space_encoded": "4Runner",
+                "slug": "4runner",
+                "series": "4runner"
+              }
+            }
+          },
+          {
+            "url": "https://www.oakbrooktoyota.com/search/new-toyota-4runner/?md=298&tp=new",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_SOCKET",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "4Runner",
+                "hyphen": "4runner",
+                "underscore": "4runner",
+                "space_plus": "4Runner",
+                "space_encoded": "4Runner",
+                "slug": "4runner",
+                "series": "4runner"
+              }
+            }
+          },
+          {
+            "url": "https://www.oakbrooktoyota.com/new-toyota-4runner/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.oakbrooktoyota.com/searchnew.aspx?model=4Runner",
+          "confidence": 0.8,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": false,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": true
+          }
+        },
+        "tested_count": 3
+      },
+      "Camry": {
+        "generated_urls": [
+          {
+            "url": "https://www.oakbrooktoyota.com/searchnew.aspx?model=Camry",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_SOCKET",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Camry",
+                "hyphen": "camry",
+                "underscore": "camry",
+                "space_plus": "Camry",
+                "space_encoded": "Camry",
+                "slug": "camry",
+                "series": "camry"
+              }
+            }
+          },
+          {
+            "url": "https://www.oakbrooktoyota.com/search/new-toyota-camry/?md=300&tp=new",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_SOCKET",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Camry",
+                "hyphen": "camry",
+                "underscore": "camry",
+                "space_plus": "Camry",
+                "space_encoded": "Camry",
+                "slug": "camry",
+                "series": "camry"
+              }
+            }
+          },
+          {
+            "url": "https://www.oakbrooktoyota.com/new-toyota-camry/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.oakbrooktoyota.com/searchnew.aspx?model=Camry",
+          "confidence": 0.8,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": false,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": true
+          }
+        },
+        "tested_count": 3
+      },
+      "RAV4": {
+        "generated_urls": [
+          {
+            "url": "https://www.oakbrooktoyota.com/searchnew.aspx?model=RAV4",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_SOCKET",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "RAV4",
+                "hyphen": "rav4",
+                "underscore": "rav4",
+                "space_plus": "RAV4",
+                "space_encoded": "RAV4",
+                "slug": "rav4",
+                "series": "rav4"
+              }
+            }
+          },
+          {
+            "url": "https://www.oakbrooktoyota.com/search/new-toyota-rav4/?md=303&tp=new",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_SOCKET",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "RAV4",
+                "hyphen": "rav4",
+                "underscore": "rav4",
+                "space_plus": "RAV4",
+                "space_encoded": "RAV4",
+                "slug": "rav4",
+                "series": "rav4"
+              }
+            }
+          },
+          {
+            "url": "https://www.oakbrooktoyota.com/new-toyota-rav4/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.oakbrooktoyota.com/searchnew.aspx?model=RAV4",
+          "confidence": 0.8,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": false,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": true
+          }
+        },
+        "tested_count": 3
+      }
+    }
+  },
+  {
+    "dealer_id": 183,
+    "dealer_name": "FINDLAY TOYOTA",
+    "dealer_code": "27020",
+    "homepage": "https://www.findlaytoyota.com",
+    "backend_type": "FOX_DEALER",
+    "models": {
+      "Land Cruiser": {
+        "generated_urls": [
+          {
+            "url": "https://www.findlaytoyota.com/inventory/new-toyota-land_cruiser/",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "FOX_DEALER",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Land Cruiser",
+                "hyphen": "land-cruiser",
+                "underscore": "land_cruiser",
+                "space_plus": "Land+Cruiser",
+                "space_encoded": "Land%20Cruiser",
+                "slug": "land-cruiser",
+                "series": "landcruiser"
+              }
+            }
+          },
+          {
+            "url": "https://www.findlaytoyota.com/inventory/?make=Toyota&model=Land%20Cruiser",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "FOX_DEALER",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Land Cruiser",
+                "hyphen": "land-cruiser",
+                "underscore": "land_cruiser",
+                "space_plus": "Land+Cruiser",
+                "space_encoded": "Land%20Cruiser",
+                "slug": "land-cruiser",
+                "series": "landcruiser"
+              }
+            }
+          },
+          {
+            "url": "https://www.findlaytoyota.com/new-toyota-land-cruiser/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.findlaytoyota.com/inventory/new-toyota-land_cruiser/",
+          "confidence": 1.1,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": true,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      },
+      "4Runner": {
+        "generated_urls": [
+          {
+            "url": "https://www.findlaytoyota.com/inventory/new-toyota-4runner/",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "FOX_DEALER",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "4Runner",
+                "hyphen": "4runner",
+                "underscore": "4runner",
+                "space_plus": "4Runner",
+                "space_encoded": "4Runner",
+                "slug": "4runner",
+                "series": "4runner"
+              }
+            }
+          },
+          {
+            "url": "https://www.findlaytoyota.com/inventory/?make=Toyota&model=4Runner",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "FOX_DEALER",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "4Runner",
+                "hyphen": "4runner",
+                "underscore": "4runner",
+                "space_plus": "4Runner",
+                "space_encoded": "4Runner",
+                "slug": "4runner",
+                "series": "4runner"
+              }
+            }
+          },
+          {
+            "url": "https://www.findlaytoyota.com/new-toyota-4runner/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.findlaytoyota.com/inventory/new-toyota-4runner/",
+          "confidence": 1.1,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": true,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      },
+      "Camry": {
+        "generated_urls": [
+          {
+            "url": "https://www.findlaytoyota.com/inventory/new-toyota-camry/",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "FOX_DEALER",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Camry",
+                "hyphen": "camry",
+                "underscore": "camry",
+                "space_plus": "Camry",
+                "space_encoded": "Camry",
+                "slug": "camry",
+                "series": "camry"
+              }
+            }
+          },
+          {
+            "url": "https://www.findlaytoyota.com/inventory/?make=Toyota&model=Camry",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "FOX_DEALER",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Camry",
+                "hyphen": "camry",
+                "underscore": "camry",
+                "space_plus": "Camry",
+                "space_encoded": "Camry",
+                "slug": "camry",
+                "series": "camry"
+              }
+            }
+          },
+          {
+            "url": "https://www.findlaytoyota.com/new-toyota-camry/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.findlaytoyota.com/inventory/new-toyota-camry/",
+          "confidence": 1.05,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": true,
+            "has_toyota": true,
+            "has_results": false,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      },
+      "RAV4": {
+        "generated_urls": [
+          {
+            "url": "https://www.findlaytoyota.com/inventory/new-toyota-rav4/",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "FOX_DEALER",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "RAV4",
+                "hyphen": "rav4",
+                "underscore": "rav4",
+                "space_plus": "RAV4",
+                "space_encoded": "RAV4",
+                "slug": "rav4",
+                "series": "rav4"
+              }
+            }
+          },
+          {
+            "url": "https://www.findlaytoyota.com/inventory/?make=Toyota&model=RAV4",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "FOX_DEALER",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "RAV4",
+                "hyphen": "rav4",
+                "underscore": "rav4",
+                "space_plus": "RAV4",
+                "space_encoded": "RAV4",
+                "slug": "rav4",
+                "series": "rav4"
+              }
+            }
+          },
+          {
+            "url": "https://www.findlaytoyota.com/new-toyota-rav4/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.findlaytoyota.com/inventory/new-toyota-rav4/",
+          "confidence": 1.1,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": true,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      }
+    }
+  },
+  {
+    "dealer_id": 121,
+    "dealer_name": "FINDLAY TOYOTA PRESCOTT",
+    "dealer_code": "2055",
+    "homepage": "https://www.findlaytoyotaprescott.com",
+    "backend_type": "FOX_DEALER",
+    "models": {
+      "Land Cruiser": {
+        "generated_urls": [
+          {
+            "url": "https://www.findlaytoyotaprescott.com/inventory/new-toyota-land_cruiser/",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "FOX_DEALER",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Land Cruiser",
+                "hyphen": "land-cruiser",
+                "underscore": "land_cruiser",
+                "space_plus": "Land+Cruiser",
+                "space_encoded": "Land%20Cruiser",
+                "slug": "land-cruiser",
+                "series": "landcruiser"
+              }
+            }
+          },
+          {
+            "url": "https://www.findlaytoyotaprescott.com/inventory/?make=Toyota&model=Land%20Cruiser",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "FOX_DEALER",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Land Cruiser",
+                "hyphen": "land-cruiser",
+                "underscore": "land_cruiser",
+                "space_plus": "Land+Cruiser",
+                "space_encoded": "Land%20Cruiser",
+                "slug": "land-cruiser",
+                "series": "landcruiser"
+              }
+            }
+          },
+          {
+            "url": "https://www.findlaytoyotaprescott.com/new-toyota-land-cruiser/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.findlaytoyotaprescott.com/inventory/new-toyota-land_cruiser/",
+          "confidence": 1.1,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": true,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      },
+      "4Runner": {
+        "generated_urls": [
+          {
+            "url": "https://www.findlaytoyotaprescott.com/inventory/new-toyota-4runner/",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "FOX_DEALER",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "4Runner",
+                "hyphen": "4runner",
+                "underscore": "4runner",
+                "space_plus": "4Runner",
+                "space_encoded": "4Runner",
+                "slug": "4runner",
+                "series": "4runner"
+              }
+            }
+          },
+          {
+            "url": "https://www.findlaytoyotaprescott.com/inventory/?make=Toyota&model=4Runner",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "FOX_DEALER",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "4Runner",
+                "hyphen": "4runner",
+                "underscore": "4runner",
+                "space_plus": "4Runner",
+                "space_encoded": "4Runner",
+                "slug": "4runner",
+                "series": "4runner"
+              }
+            }
+          },
+          {
+            "url": "https://www.findlaytoyotaprescott.com/new-toyota-4runner/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.findlaytoyotaprescott.com/inventory/new-toyota-4runner/",
+          "confidence": 1.05,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": true,
+            "has_toyota": true,
+            "has_results": false,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      },
+      "Camry": {
+        "generated_urls": [
+          {
+            "url": "https://www.findlaytoyotaprescott.com/inventory/new-toyota-camry/",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "FOX_DEALER",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Camry",
+                "hyphen": "camry",
+                "underscore": "camry",
+                "space_plus": "Camry",
+                "space_encoded": "Camry",
+                "slug": "camry",
+                "series": "camry"
+              }
+            }
+          },
+          {
+            "url": "https://www.findlaytoyotaprescott.com/inventory/?make=Toyota&model=Camry",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "FOX_DEALER",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Camry",
+                "hyphen": "camry",
+                "underscore": "camry",
+                "space_plus": "Camry",
+                "space_encoded": "Camry",
+                "slug": "camry",
+                "series": "camry"
+              }
+            }
+          },
+          {
+            "url": "https://www.findlaytoyotaprescott.com/new-toyota-camry/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.findlaytoyotaprescott.com/inventory/new-toyota-camry/",
+          "confidence": 1.1,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": true,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      },
+      "RAV4": {
+        "generated_urls": [
+          {
+            "url": "https://www.findlaytoyotaprescott.com/inventory/new-toyota-rav4/",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "FOX_DEALER",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "RAV4",
+                "hyphen": "rav4",
+                "underscore": "rav4",
+                "space_plus": "RAV4",
+                "space_encoded": "RAV4",
+                "slug": "rav4",
+                "series": "rav4"
+              }
+            }
+          },
+          {
+            "url": "https://www.findlaytoyotaprescott.com/inventory/?make=Toyota&model=RAV4",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "FOX_DEALER",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "RAV4",
+                "hyphen": "rav4",
+                "underscore": "rav4",
+                "space_plus": "RAV4",
+                "space_encoded": "RAV4",
+                "slug": "rav4",
+                "series": "rav4"
+              }
+            }
+          },
+          {
+            "url": "https://www.findlaytoyotaprescott.com/new-toyota-rav4/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.findlaytoyotaprescott.com/inventory/new-toyota-rav4/",
+          "confidence": 1.1,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": true,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      }
+    }
+  },
+  {
+    "dealer_id": 21,
+    "dealer_name": "ROMEOVILLE TOYOTA",
+    "dealer_code": "12133",
+    "homepage": "https://www.romeoville-toyota.com",
+    "backend_type": "DEALER_ALCHEMY",
+    "models": {
+      "Land Cruiser": {
+        "generated_urls": [
+          {
+            "url": "https://www.romeoville-toyota.com/new-vehicles/?model=Land%20Cruiser",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_ALCHEMY",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Land Cruiser",
+                "hyphen": "land-cruiser",
+                "underscore": "land_cruiser",
+                "space_plus": "Land+Cruiser",
+                "space_encoded": "Land%20Cruiser",
+                "slug": "land-cruiser",
+                "series": "landcruiser"
+              }
+            }
+          },
+          {
+            "url": "https://smartpath.romeoville-toyota.com/inventory/search?dealerCd=12133&series=landcruiser&source=t3&type=new",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_ALCHEMY",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Land Cruiser",
+                "hyphen": "land-cruiser",
+                "underscore": "land_cruiser",
+                "space_plus": "Land+Cruiser",
+                "space_encoded": "Land%20Cruiser",
+                "slug": "land-cruiser",
+                "series": "landcruiser"
+              }
+            }
+          },
+          {
+            "url": "https://www.romeoville-toyota.com/new-toyota-land-cruiser/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": null,
+        "tested_count": 3
+      },
+      "4Runner": {
+        "generated_urls": [
+          {
+            "url": "https://www.romeoville-toyota.com/new-vehicles/?model=4Runner",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_ALCHEMY",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "4Runner",
+                "hyphen": "4runner",
+                "underscore": "4runner",
+                "space_plus": "4Runner",
+                "space_encoded": "4Runner",
+                "slug": "4runner",
+                "series": "4runner"
+              }
+            }
+          },
+          {
+            "url": "https://smartpath.romeoville-toyota.com/inventory/search?dealerCd=12133&series=4runner&source=t3&type=new",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_ALCHEMY",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "4Runner",
+                "hyphen": "4runner",
+                "underscore": "4runner",
+                "space_plus": "4Runner",
+                "space_encoded": "4Runner",
+                "slug": "4runner",
+                "series": "4runner"
+              }
+            }
+          },
+          {
+            "url": "https://www.romeoville-toyota.com/new-toyota-4runner/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": null,
+        "tested_count": 3
+      },
+      "Camry": {
+        "generated_urls": [
+          {
+            "url": "https://www.romeoville-toyota.com/new-vehicles/?model=Camry",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_ALCHEMY",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Camry",
+                "hyphen": "camry",
+                "underscore": "camry",
+                "space_plus": "Camry",
+                "space_encoded": "Camry",
+                "slug": "camry",
+                "series": "camry"
+              }
+            }
+          },
+          {
+            "url": "https://smartpath.romeoville-toyota.com/inventory/search?dealerCd=12133&series=camry&source=t3&type=new",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_ALCHEMY",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Camry",
+                "hyphen": "camry",
+                "underscore": "camry",
+                "space_plus": "Camry",
+                "space_encoded": "Camry",
+                "slug": "camry",
+                "series": "camry"
+              }
+            }
+          },
+          {
+            "url": "https://www.romeoville-toyota.com/new-toyota-camry/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": null,
+        "tested_count": 3
+      },
+      "RAV4": {
+        "generated_urls": [
+          {
+            "url": "https://www.romeoville-toyota.com/new-vehicles/?model=RAV4",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_ALCHEMY",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "RAV4",
+                "hyphen": "rav4",
+                "underscore": "rav4",
+                "space_plus": "RAV4",
+                "space_encoded": "RAV4",
+                "slug": "rav4",
+                "series": "rav4"
+              }
+            }
+          },
+          {
+            "url": "https://smartpath.romeoville-toyota.com/inventory/search?dealerCd=12133&series=rav4&source=t3&type=new",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_ALCHEMY",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "RAV4",
+                "hyphen": "rav4",
+                "underscore": "rav4",
+                "space_plus": "RAV4",
+                "space_encoded": "RAV4",
+                "slug": "rav4",
+                "series": "rav4"
+              }
+            }
+          },
+          {
+            "url": "https://www.romeoville-toyota.com/new-toyota-rav4/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": null,
+        "tested_count": 3
+      }
+    }
+  },
+  {
+    "dealer_id": 15,
+    "dealer_name": "ARLINGTON TOYOTA",
+    "dealer_code": "12102",
+    "homepage": "https://www.arlingtontoyota.com",
+    "backend_type": "DEALER_VENOM",
+    "models": {
+      "Land Cruiser": {
+        "generated_urls": [
+          {
+            "url": "https://www.arlingtontoyota.com/new-vehicles/?make=Toyota&model=Land%20Cruiser",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_VENOM",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Land Cruiser",
+                "hyphen": "land-cruiser",
+                "underscore": "land_cruiser",
+                "space_plus": "Land+Cruiser",
+                "space_encoded": "Land%20Cruiser",
+                "slug": "land-cruiser",
+                "series": "landcruiser"
+              }
+            }
+          },
+          {
+            "url": "https://www.arlingtontoyota.com/new-toyota-land-cruiser/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          },
+          {
+            "url": "https://www.arlingtontoyota.com/inventory/land-cruiser/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "inventory-slug"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.arlingtontoyota.com/new-vehicles/?make=Toyota&model=Land%20Cruiser",
+          "confidence": 1.0,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": true,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": true
+          }
+        },
+        "tested_count": 3
+      },
+      "4Runner": {
+        "generated_urls": [
+          {
+            "url": "https://www.arlingtontoyota.com/new-vehicles/?make=Toyota&model=4Runner",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_VENOM",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "4Runner",
+                "hyphen": "4runner",
+                "underscore": "4runner",
+                "space_plus": "4Runner",
+                "space_encoded": "4Runner",
+                "slug": "4runner",
+                "series": "4runner"
+              }
+            }
+          },
+          {
+            "url": "https://www.arlingtontoyota.com/new-toyota-4runner/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          },
+          {
+            "url": "https://www.arlingtontoyota.com/inventory/4runner/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "inventory-slug"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.arlingtontoyota.com/new-vehicles/?make=Toyota&model=4Runner",
+          "confidence": 1.0,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": true,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": true
+          }
+        },
+        "tested_count": 3
+      },
+      "Camry": {
+        "generated_urls": [
+          {
+            "url": "https://www.arlingtontoyota.com/new-vehicles/?make=Toyota&model=Camry",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_VENOM",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Camry",
+                "hyphen": "camry",
+                "underscore": "camry",
+                "space_plus": "Camry",
+                "space_encoded": "Camry",
+                "slug": "camry",
+                "series": "camry"
+              }
+            }
+          },
+          {
+            "url": "https://www.arlingtontoyota.com/new-toyota-camry/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          },
+          {
+            "url": "https://www.arlingtontoyota.com/inventory/camry/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "inventory-slug"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.arlingtontoyota.com/new-vehicles/?make=Toyota&model=Camry",
+          "confidence": 1.0,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": true,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": true
+          }
+        },
+        "tested_count": 3
+      },
+      "RAV4": {
+        "generated_urls": [
+          {
+            "url": "https://www.arlingtontoyota.com/new-vehicles/?make=Toyota&model=RAV4",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALER_VENOM",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "RAV4",
+                "hyphen": "rav4",
+                "underscore": "rav4",
+                "space_plus": "RAV4",
+                "space_encoded": "RAV4",
+                "slug": "rav4",
+                "series": "rav4"
+              }
+            }
+          },
+          {
+            "url": "https://www.arlingtontoyota.com/new-toyota-rav4/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          },
+          {
+            "url": "https://www.arlingtontoyota.com/inventory/rav4/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "inventory-slug"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.arlingtontoyota.com/new-vehicles/?make=Toyota&model=RAV4",
+          "confidence": 1.0,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": true,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": true
+          }
+        },
+        "tested_count": 3
+      }
+    }
+  },
+  {
+    "dealer_id": 6,
+    "dealer_name": "TETON TOYOTA",
+    "dealer_code": "11035",
+    "homepage": "https://www.tetontoyota.com",
+    "backend_type": "TEAM_VELOCITY",
+    "models": {
+      "Land Cruiser": {
+        "generated_urls": [
+          {
+            "url": "https://www.tetontoyota.com/inventory/new/toyota/land-cruiser",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "TEAM_VELOCITY",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Land Cruiser",
+                "hyphen": "land-cruiser",
+                "underscore": "land_cruiser",
+                "space_plus": "Land+Cruiser",
+                "space_encoded": "Land%20Cruiser",
+                "slug": "land-cruiser",
+                "series": "landcruiser"
+              }
+            }
+          },
+          {
+            "url": "https://www.tetontoyota.com/inventory/new/toyota/land-cruiser?paymenttype=cash&instock=true&intransit=true&inproduction=true",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "TEAM_VELOCITY",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Land Cruiser",
+                "hyphen": "land-cruiser",
+                "underscore": "land_cruiser",
+                "space_plus": "Land+Cruiser",
+                "space_encoded": "Land%20Cruiser",
+                "slug": "land-cruiser",
+                "series": "landcruiser"
+              }
+            }
+          },
+          {
+            "url": "https://www.tetontoyota.com/new-toyota-land-cruiser/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.tetontoyota.com/inventory/new/toyota/land-cruiser",
+          "confidence": 1.1,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": true,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      },
+      "4Runner": {
+        "generated_urls": [
+          {
+            "url": "https://www.tetontoyota.com/inventory/new/toyota/4runner",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "TEAM_VELOCITY",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "4Runner",
+                "hyphen": "4runner",
+                "underscore": "4runner",
+                "space_plus": "4Runner",
+                "space_encoded": "4Runner",
+                "slug": "4runner",
+                "series": "4runner"
+              }
+            }
+          },
+          {
+            "url": "https://www.tetontoyota.com/inventory/new/toyota/4runner?paymenttype=cash&instock=true&intransit=true&inproduction=true",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "TEAM_VELOCITY",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "4Runner",
+                "hyphen": "4runner",
+                "underscore": "4runner",
+                "space_plus": "4Runner",
+                "space_encoded": "4Runner",
+                "slug": "4runner",
+                "series": "4runner"
+              }
+            }
+          },
+          {
+            "url": "https://www.tetontoyota.com/new-toyota-4runner/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.tetontoyota.com/inventory/new/toyota/4runner",
+          "confidence": 1.1,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": true,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      },
+      "Camry": {
+        "generated_urls": [
+          {
+            "url": "https://www.tetontoyota.com/inventory/new/toyota/camry",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "TEAM_VELOCITY",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Camry",
+                "hyphen": "camry",
+                "underscore": "camry",
+                "space_plus": "Camry",
+                "space_encoded": "Camry",
+                "slug": "camry",
+                "series": "camry"
+              }
+            }
+          },
+          {
+            "url": "https://www.tetontoyota.com/inventory/new/toyota/camry?paymenttype=cash&instock=true&intransit=true&inproduction=true",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "TEAM_VELOCITY",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Camry",
+                "hyphen": "camry",
+                "underscore": "camry",
+                "space_plus": "Camry",
+                "space_encoded": "Camry",
+                "slug": "camry",
+                "series": "camry"
+              }
+            }
+          },
+          {
+            "url": "https://www.tetontoyota.com/new-toyota-camry/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.tetontoyota.com/inventory/new/toyota/camry",
+          "confidence": 1.1,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": true,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      },
+      "RAV4": {
+        "generated_urls": [
+          {
+            "url": "https://www.tetontoyota.com/inventory/new/toyota/rav4",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "TEAM_VELOCITY",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "RAV4",
+                "hyphen": "rav4",
+                "underscore": "rav4",
+                "space_plus": "RAV4",
+                "space_encoded": "RAV4",
+                "slug": "rav4",
+                "series": "rav4"
+              }
+            }
+          },
+          {
+            "url": "https://www.tetontoyota.com/inventory/new/toyota/rav4?paymenttype=cash&instock=true&intransit=true&inproduction=true",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "TEAM_VELOCITY",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "RAV4",
+                "hyphen": "rav4",
+                "underscore": "rav4",
+                "space_plus": "RAV4",
+                "space_encoded": "RAV4",
+                "slug": "rav4",
+                "series": "rav4"
+              }
+            }
+          },
+          {
+            "url": "https://www.tetontoyota.com/new-toyota-rav4/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.tetontoyota.com/inventory/new/toyota/rav4",
+          "confidence": 1.1,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": true,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      }
+    }
+  },
+  {
+    "dealer_id": 32,
+    "dealer_name": "ADVANTAGE TOY/RIVER OAKS",
+    "dealer_code": "12159",
+    "homepage": "https://www.advantagetoyotariveroaks.com",
+    "backend_type": "TEAM_VELOCITY",
+    "models": {
+      "Land Cruiser": {
+        "generated_urls": [
+          {
+            "url": "https://www.advantagetoyotariveroaks.com/inventory/new/toyota/land-cruiser",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "TEAM_VELOCITY",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Land Cruiser",
+                "hyphen": "land-cruiser",
+                "underscore": "land_cruiser",
+                "space_plus": "Land+Cruiser",
+                "space_encoded": "Land%20Cruiser",
+                "slug": "land-cruiser",
+                "series": "landcruiser"
+              }
+            }
+          },
+          {
+            "url": "https://www.advantagetoyotariveroaks.com/inventory/new/toyota/land-cruiser?paymenttype=cash&instock=true&intransit=true&inproduction=true",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "TEAM_VELOCITY",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Land Cruiser",
+                "hyphen": "land-cruiser",
+                "underscore": "land_cruiser",
+                "space_plus": "Land+Cruiser",
+                "space_encoded": "Land%20Cruiser",
+                "slug": "land-cruiser",
+                "series": "landcruiser"
+              }
+            }
+          },
+          {
+            "url": "https://www.advantagetoyotariveroaks.com/new-toyota-land-cruiser/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.advantagetoyotariveroaks.com/inventory/new/toyota/land-cruiser",
+          "confidence": 0.1,
+          "indicators": {
+            "has_vin": false,
+            "has_price": false,
+            "has_inventory": false,
+            "has_model": false,
+            "has_toyota": false,
+            "has_results": false,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      },
+      "4Runner": {
+        "generated_urls": [
+          {
+            "url": "https://www.advantagetoyotariveroaks.com/inventory/new/toyota/4runner",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "TEAM_VELOCITY",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "4Runner",
+                "hyphen": "4runner",
+                "underscore": "4runner",
+                "space_plus": "4Runner",
+                "space_encoded": "4Runner",
+                "slug": "4runner",
+                "series": "4runner"
+              }
+            }
+          },
+          {
+            "url": "https://www.advantagetoyotariveroaks.com/inventory/new/toyota/4runner?paymenttype=cash&instock=true&intransit=true&inproduction=true",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "TEAM_VELOCITY",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "4Runner",
+                "hyphen": "4runner",
+                "underscore": "4runner",
+                "space_plus": "4Runner",
+                "space_encoded": "4Runner",
+                "slug": "4runner",
+                "series": "4runner"
+              }
+            }
+          },
+          {
+            "url": "https://www.advantagetoyotariveroaks.com/new-toyota-4runner/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.advantagetoyotariveroaks.com/inventory/new/toyota/4runner",
+          "confidence": 0.1,
+          "indicators": {
+            "has_vin": false,
+            "has_price": false,
+            "has_inventory": false,
+            "has_model": false,
+            "has_toyota": false,
+            "has_results": false,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      },
+      "Camry": {
+        "generated_urls": [
+          {
+            "url": "https://www.advantagetoyotariveroaks.com/inventory/new/toyota/camry",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "TEAM_VELOCITY",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Camry",
+                "hyphen": "camry",
+                "underscore": "camry",
+                "space_plus": "Camry",
+                "space_encoded": "Camry",
+                "slug": "camry",
+                "series": "camry"
+              }
+            }
+          },
+          {
+            "url": "https://www.advantagetoyotariveroaks.com/inventory/new/toyota/camry?paymenttype=cash&instock=true&intransit=true&inproduction=true",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "TEAM_VELOCITY",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Camry",
+                "hyphen": "camry",
+                "underscore": "camry",
+                "space_plus": "Camry",
+                "space_encoded": "Camry",
+                "slug": "camry",
+                "series": "camry"
+              }
+            }
+          },
+          {
+            "url": "https://www.advantagetoyotariveroaks.com/new-toyota-camry/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.advantagetoyotariveroaks.com/inventory/new/toyota/camry",
+          "confidence": 0.1,
+          "indicators": {
+            "has_vin": false,
+            "has_price": false,
+            "has_inventory": false,
+            "has_model": false,
+            "has_toyota": false,
+            "has_results": false,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      },
+      "RAV4": {
+        "generated_urls": [
+          {
+            "url": "https://www.advantagetoyotariveroaks.com/inventory/new/toyota/rav4",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "TEAM_VELOCITY",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "RAV4",
+                "hyphen": "rav4",
+                "underscore": "rav4",
+                "space_plus": "RAV4",
+                "space_encoded": "RAV4",
+                "slug": "rav4",
+                "series": "rav4"
+              }
+            }
+          },
+          {
+            "url": "https://www.advantagetoyotariveroaks.com/inventory/new/toyota/rav4?paymenttype=cash&instock=true&intransit=true&inproduction=true",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "TEAM_VELOCITY",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "RAV4",
+                "hyphen": "rav4",
+                "underscore": "rav4",
+                "space_plus": "RAV4",
+                "space_encoded": "RAV4",
+                "slug": "rav4",
+                "series": "rav4"
+              }
+            }
+          },
+          {
+            "url": "https://www.advantagetoyotariveroaks.com/new-toyota-rav4/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.advantagetoyotariveroaks.com/inventory/new/toyota/rav4",
+          "confidence": 0.1,
+          "indicators": {
+            "has_vin": false,
+            "has_price": false,
+            "has_inventory": false,
+            "has_model": false,
+            "has_toyota": false,
+            "has_results": false,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      }
+    }
+  },
+  {
+    "dealer_id": 29,
+    "dealer_name": "BRIAN BEMIS TOYOTA/DEKALB",
+    "dealer_code": "12151",
+    "homepage": "https://www.dekalbtoyota.com",
+    "backend_type": "DEALERON",
+    "models": {
+      "Land Cruiser": {
+        "generated_urls": [
+          {
+            "url": "https://www.dekalbtoyota.com/new-inventory/?_dFR[make][0]=Toyota&_dFR[model][0]=Land%20Cruiser",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALERON",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Land Cruiser",
+                "hyphen": "land-cruiser",
+                "underscore": "land_cruiser",
+                "space_plus": "Land+Cruiser",
+                "space_encoded": "Land%20Cruiser",
+                "slug": "land-cruiser",
+                "series": "landcruiser"
+              }
+            }
+          },
+          {
+            "url": "https://www.dekalbtoyota.com/new-toyota-land-cruiser/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          },
+          {
+            "url": "https://www.dekalbtoyota.com/inventory/land-cruiser/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "inventory-slug"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.dekalbtoyota.com/inventory/land-cruiser/",
+          "confidence": 1.1,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": true,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      },
+      "4Runner": {
+        "generated_urls": [
+          {
+            "url": "https://www.dekalbtoyota.com/new-inventory/?_dFR[make][0]=Toyota&_dFR[model][0]=4Runner",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALERON",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "4Runner",
+                "hyphen": "4runner",
+                "underscore": "4runner",
+                "space_plus": "4Runner",
+                "space_encoded": "4Runner",
+                "slug": "4runner",
+                "series": "4runner"
+              }
+            }
+          },
+          {
+            "url": "https://www.dekalbtoyota.com/new-toyota-4runner/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          },
+          {
+            "url": "https://www.dekalbtoyota.com/inventory/4runner/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "inventory-slug"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.dekalbtoyota.com/inventory/4runner/",
+          "confidence": 1.1,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": true,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      },
+      "Camry": {
+        "generated_urls": [
+          {
+            "url": "https://www.dekalbtoyota.com/new-inventory/?_dFR[make][0]=Toyota&_dFR[model][0]=Camry",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALERON",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Camry",
+                "hyphen": "camry",
+                "underscore": "camry",
+                "space_plus": "Camry",
+                "space_encoded": "Camry",
+                "slug": "camry",
+                "series": "camry"
+              }
+            }
+          },
+          {
+            "url": "https://www.dekalbtoyota.com/new-toyota-camry/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          },
+          {
+            "url": "https://www.dekalbtoyota.com/inventory/camry/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "inventory-slug"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.dekalbtoyota.com/inventory/camry/",
+          "confidence": 1.1,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": true,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      },
+      "RAV4": {
+        "generated_urls": [
+          {
+            "url": "https://www.dekalbtoyota.com/new-inventory/?_dFR[make][0]=Toyota&_dFR[model][0]=RAV4",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALERON",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "RAV4",
+                "hyphen": "rav4",
+                "underscore": "rav4",
+                "space_plus": "RAV4",
+                "space_encoded": "RAV4",
+                "slug": "rav4",
+                "series": "rav4"
+              }
+            }
+          },
+          {
+            "url": "https://www.dekalbtoyota.com/new-toyota-rav4/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          },
+          {
+            "url": "https://www.dekalbtoyota.com/inventory/rav4/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "inventory-slug"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.dekalbtoyota.com/inventory/rav4/",
+          "confidence": 1.1,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": true,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      }
+    }
+  },
+  {
+    "dealer_id": 125,
+    "dealer_name": "PAGE TOYOTA",
+    "dealer_code": "21039",
+    "homepage": "https://www.pagetoyota.com",
+    "backend_type": "DEALERON",
+    "models": {
+      "Land Cruiser": {
+        "generated_urls": [
+          {
+            "url": "https://www.pagetoyota.com/new-inventory/?_dFR[make][0]=Toyota&_dFR[model][0]=Land%20Cruiser",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALERON",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Land Cruiser",
+                "hyphen": "land-cruiser",
+                "underscore": "land_cruiser",
+                "space_plus": "Land+Cruiser",
+                "space_encoded": "Land%20Cruiser",
+                "slug": "land-cruiser",
+                "series": "landcruiser"
+              }
+            }
+          },
+          {
+            "url": "https://www.pagetoyota.com/new-toyota-land-cruiser/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          },
+          {
+            "url": "https://www.pagetoyota.com/inventory/land-cruiser/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "inventory-slug"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.pagetoyota.com/inventory/land-cruiser/",
+          "confidence": 1.0,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": true,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": true
+          }
+        },
+        "tested_count": 3
+      },
+      "4Runner": {
+        "generated_urls": [
+          {
+            "url": "https://www.pagetoyota.com/new-inventory/?_dFR[make][0]=Toyota&_dFR[model][0]=4Runner",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALERON",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "4Runner",
+                "hyphen": "4runner",
+                "underscore": "4runner",
+                "space_plus": "4Runner",
+                "space_encoded": "4Runner",
+                "slug": "4runner",
+                "series": "4runner"
+              }
+            }
+          },
+          {
+            "url": "https://www.pagetoyota.com/new-toyota-4runner/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          },
+          {
+            "url": "https://www.pagetoyota.com/inventory/4runner/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "inventory-slug"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.pagetoyota.com/new-inventory/?_dFR[make][0]=Toyota&_dFR[model][0]=4Runner",
+          "confidence": 0.9,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": false,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      },
+      "Camry": {
+        "generated_urls": [
+          {
+            "url": "https://www.pagetoyota.com/new-inventory/?_dFR[make][0]=Toyota&_dFR[model][0]=Camry",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALERON",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "Camry",
+                "hyphen": "camry",
+                "underscore": "camry",
+                "space_plus": "Camry",
+                "space_encoded": "Camry",
+                "slug": "camry",
+                "series": "camry"
+              }
+            }
+          },
+          {
+            "url": "https://www.pagetoyota.com/new-toyota-camry/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          },
+          {
+            "url": "https://www.pagetoyota.com/inventory/camry/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "inventory-slug"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.pagetoyota.com/new-inventory/?_dFR[make][0]=Toyota&_dFR[model][0]=Camry",
+          "confidence": 1.1,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": true,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      },
+      "RAV4": {
+        "generated_urls": [
+          {
+            "url": "https://www.pagetoyota.com/new-inventory/?_dFR[make][0]=Toyota&_dFR[model][0]=RAV4",
+            "metadata": {
+              "priority": 1,
+              "backend_type": "DEALERON",
+              "generated_from": "backend_detection",
+              "model_format": {
+                "original": "RAV4",
+                "hyphen": "rav4",
+                "underscore": "rav4",
+                "space_plus": "RAV4",
+                "space_encoded": "RAV4",
+                "slug": "rav4",
+                "series": "rav4"
+              }
+            }
+          },
+          {
+            "url": "https://www.pagetoyota.com/new-toyota-rav4/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "toyota-specific"
+            }
+          },
+          {
+            "url": "https://www.pagetoyota.com/inventory/rav4/",
+            "metadata": {
+              "priority": 2,
+              "pattern": "inventory-slug"
+            }
+          }
+        ],
+        "best_url": {
+          "url": "https://www.pagetoyota.com/new-inventory/?_dFR[make][0]=Toyota&_dFR[model][0]=RAV4",
+          "confidence": 1.1,
+          "indicators": {
+            "has_vin": true,
+            "has_price": true,
+            "has_inventory": true,
+            "has_model": true,
+            "has_toyota": true,
+            "has_results": true,
+            "no_results": false
+          }
+        },
+        "tested_count": 3
+      }
+    }
+  }
+]

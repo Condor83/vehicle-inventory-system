@@ -1,0 +1,25 @@
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.env
+*.env
+venv/
+.venv/
+ENV/
+
+# Logs
+*.log
+logs/
+
+# Node
+node_modules/
+
+# Misc
+*.sqlite3
