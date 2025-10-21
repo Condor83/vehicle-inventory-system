@@ -1,0 +1,34 @@
+# Repository structure quick reference for agents and contributors
+root:
+  README.md: "Project overview, setup, and troubleshooting"
+  map.yaml: "This file – directory navigation guide"
+  docs/:
+    description: "Reference docs, source spreadsheets, and dealer data"
+    services/:
+      scraping_service/README.md: "Details for the main scraping service"
+      firecrawl_client/README.md: "Firecrawl client integration notes"
+      url_patterns/README.md: "Backend URL template catalogue"
+    scripts/:
+      run_single_scrape/README.md: "Manual one-off scrape usage"
+      run_batch_scrape/README.md: "Batch scraping driver and options"
+      update_dealer_urls/README.md: "Dealer URL override instructions"
+    Vehicle Locator - *.xlsx: "Raw OEM allocation spreadsheets"
+    dealer_homepages.csv: "Seed data for dealer onboarding"
+  backend/:
+    README.md: "Backend-specific setup (see root README for overall)"
+    app/:
+      main.py: "FastAPI entry point"
+      services/:
+        scraping.py: "Inventory scraping orchestrator"
+        firecrawl_client.py: "Async Firecrawl wrapper"
+        url_patterns.py: "Dealer backend detection & URL templates"
+      models/: "SQLAlchemy models"
+      api/: "FastAPI routers (dealers, inventory, vehicles, scraping, imports)"
+    scripts/:
+      run_single_scrape.py: "Manual scrape CLI"
+      run_batch_scrape.py: "Batch scrape CLI"
+      update_dealer_urls.py: "Dealer homepage/inventory template patcher"
+      seed_database.py: "Initial DB population from docs/*.xlsx"
+  dealer_markdowns/: "Firecrawl snapshot markdown files per dealer"
+  frontend/: "Placeholder for future UI implementation"
+  sessions/: "Historical session logs"

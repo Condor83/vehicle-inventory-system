@@ -50,6 +50,7 @@ class URLPatternConfig:
     URL_TEMPLATES = {
         DealerBackendType.CDK_GLOBAL: {
             "new": "/new-inventory/index.htm?make=Toyota&model={model}&gvBodyStyle={body_style}",
+            "new_model": "/new-inventory/index.htm?model={model_plus}",
             "used": "/used-inventory/index.htm?make=Toyota&model={model}",
             "certified": "/certified-inventory/index.htm?make=Toyota&model={model}",
             "model_format": "space_plus",  # Land Cruiser -> Land+Cruiser
@@ -65,6 +66,7 @@ class URLPatternConfig:
         DealerBackendType.DEALER_SOCKET: [
             {
                 "new": "/searchnew.aspx?model={model}",
+                "new_model_trim": "/searchnew.aspx?ModelAndTrim={model_plus}",
                 "used": "/searchused.aspx?model={model}",
                 "all": "/searchall.aspx?model={model}",
                 "model_format": "space_encoded",  # Land Cruiser -> Land%20Cruiser
@@ -112,6 +114,7 @@ class URLPatternConfig:
             "new": "/new-inventory/?_dFR[make][0]=Toyota&_dFR[model][0]={model_encoded}",
             "used": "/used-inventory/?_dFR[make][0]=Toyota&_dFR[model][0]={model_encoded}",
             "certified": "/certified-inventory/?_dFR[make][0]=Toyota&_dFR[model][0]={model_encoded}",
+            "new_alt": "/searchnew.aspx?ModelAndTrim={model_plus}",
             "model_format": "space_encoded",  # Land Cruiser -> Land%20Cruiser
         },
         DealerBackendType.DEALER_PROCESS: {
@@ -345,28 +348,15 @@ def generate_inventory_url(
                 else:
                     urls.append(url)
     elif inventory_type in templates:
-        url_template = templates[inventory_type]
-        try:
-            url = dealer_homepage + url_template.format(
-                model=model_encoded,
-                model_slug=model_slug,
-                model_underscore=model_underscore,
-                model_plus=model_plus,
-                model_encoded=model_encoded,
-                model_id=model_id,
-                model_series=model_series,
-                body_style=body_style,
-                domain=domain,
-                dealer_code=dealer_code or "",
-            )
-        except KeyError:
-            url = None
-        if url:
-            urls.append(url)
+        related_keys = [inventory_type] + [
+            key for key in templates.keys()
+            if key.startswith(f"{inventory_type}_")
+        ]
 
-        # Add alternative filtered URL if available
-        if f"{inventory_type}_filtered" in templates:
-            url_template = templates[f"{inventory_type}_filtered"]
+        for key in related_keys:
+            url_template = templates.get(key)
+            if not url_template:
+                continue
             try:
                 url = dealer_homepage + url_template.format(
                     model=model_encoded,
@@ -377,6 +367,8 @@ def generate_inventory_url(
                     model_id=model_id,
                     model_series=model_series,
                     body_style=body_style,
+                    domain=domain,
+                    dealer_code=dealer_code or "",
                 )
             except KeyError:
                 url = None

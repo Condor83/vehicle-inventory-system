@@ -6,6 +6,7 @@ A comprehensive system for tracking vehicle inventory and pricing across dealers
 
 - **Data Ingestion**: Import vehicle inventory from Excel/CSV spreadsheets
 - **Web Scraping**: Automated scraping of dealership websites using Firecrawl.dev
+- **Detail Fallback**: Automatically drills into vehicle detail pages when list views omit VIN or pricing
 - **Price Tracking**: Historical tracking of price changes and special offers
 - **Pricing Analytics**: Calculate and visualize pricing deltas from MSRP
 - **RESTful API**: Comprehensive FastAPI backend with full CRUD operations
@@ -215,7 +216,7 @@ The system uses Firecrawl.dev's semantic scraping capabilities. Configure semant
 
 ```json
 {
-  "firecrawl_instructions": [
+"firecrawl_instructions": [
     "Find the advertised vehicle price",
     "Extract VIN number",
     "Identify special offers or discounts",
@@ -223,6 +224,13 @@ The system uses Firecrawl.dev's semantic scraping capabilities. Configure semant
   ]
 }
 ```
+
+## Documentation & Navigation
+
+- Repository overview: [`map.yaml`](./map.yaml)
+- Service guides: [`docs/services/`](./docs/services/)
+- Script guides: [`docs/scripts/`](./docs/scripts/)
+- Session history & datasets: [`docs/`](./docs/)
 
 ## Development
 

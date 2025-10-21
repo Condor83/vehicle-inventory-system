@@ -1,0 +1,72 @@
+[
+  {
+    "dealer_id": 35,
+    "dealer_name": "TOYOTA OF FOX LAKE",
+    "dealer_code": "12165",
+    "backend_type": "CDK_GLOBAL",
+    "url": "https://www.toyotaoffoxlake.com/new-inventory/index.htm?make=Toyota&model=Land%20Cruiser"
+  },
+  {
+    "dealer_id": 9,
+    "dealer_name": "HILAND TOYOTA",
+    "dealer_code": "12042",
+    "backend_type": "CDK_GLOBAL",
+    "url": "https://www.hilandtoyota.com/new-inventory/index.htm?make=Toyota&model=Land%20Cruiser"
+  },
+  {
+    "dealer_id": 43,
+    "dealer_name": "EVANS TOYOTA",
+    "dealer_code": "13035",
+    "backend_type": "DEALER_SOCKET",
+    "url": "https://www.evanstoyota.com/search/new-toyota-land-cruiser"
+  },
+  {
+    "dealer_id": 10,
+    "dealer_name": "LOMBARD TOYOTA",
+    "dealer_code": "12074",
+    "backend_type": "DEALER_SOCKET",
+    "url": "https://www.lombardtoyota.com/search/new-toyota-land-cruiser"
+  },
+  {
+    "dealer_id": 25,
+    "dealer_name": "ST. CHARLES TOYOTA",
+    "dealer_code": "12138",
+    "backend_type": "DEALER_INSPIRE",
+    "url": "https://www.stcharlestoyota.com/new-vehicles/toyota/land-cruiser/"
+  },
+  {
+    "dealer_id": 67,
+    "dealer_name": "MCGRATH TOYOTA IOWA CITY",
+    "dealer_code": "14055",
+    "backend_type": "DEALER_INSPIRE",
+    "url": "https://www.toyotaiowacity.com/new-vehicles/toyota/land-cruiser/"
+  },
+  {
+    "dealer_id": 29,
+    "dealer_name": "BRIAN BEMIS TOYOTA/DEKALB",
+    "dealer_code": "12151",
+    "backend_type": "DEALERON",
+    "url": "https://www.dekalbtoyota.com/new-vehicles/toyota/land-cruiser/"
+  },
+  {
+    "dealer_id": 125,
+    "dealer_name": "PAGE TOYOTA",
+    "dealer_code": "21039",
+    "backend_type": "DEALERON",
+    "url": "https://www.pagetoyota.com/new-vehicles/toyota/land-cruiser/"
+  },
+  {
+    "dealer_id": 6,
+    "dealer_name": "TETON TOYOTA",
+    "dealer_code": "11035",
+    "backend_type": "TEAM_VELOCITY",
+    "url": "https://www.tetontoyota.com/inventory/new/toyota/land-cruiser"
+  },
+  {
+    "dealer_id": 37,
+    "dealer_name": "TOYOTA ON EDENS",
+    "dealer_code": "12167",
+    "backend_type": "TEAM_VELOCITY",
+    "url": "https://www.toyotaonedens.com/inventory/new/toyota/land-cruiser"
+  }
+]

@@ -1,0 +1,9 @@
+{
+       "subagent_type": "firecrawl",
+       "description": "Firecrawl MCP server for web scraping/search",
+       "command": "npx",
+       "args": ["-y", "firecrawl-mcp"],
+       "env": {
+         "FIRECRAWL_API_KEY": "${env:FIRECRAWL_API_KEY}"
+       }
+     }

@@ -1,0 +1,261 @@
+[
+  {
+    "dealer_id": 35,
+    "dealer_name": "TOYOTA OF FOX LAKE",
+    "dealer_code": "12165",
+    "backend_type": "CDK_GLOBAL",
+    "url": "https://www.toyotaoffoxlake.com/new-inventory/index.htm?make=Toyota&model=Land%20Cruiser"
+  },
+  {
+    "dealer_id": 9,
+    "dealer_name": "HILAND TOYOTA",
+    "dealer_code": "12042",
+    "backend_type": "CDK_GLOBAL",
+    "url": "https://www.hilandtoyota.com/new-inventory/index.htm?make=Toyota&model=Land%20Cruiser"
+  },
+  {
+    "dealer_id": 45,
+    "dealer_name": "HEART CITY TOYOTA",
+    "dealer_code": "13044",
+    "backend_type": "CDK_GLOBAL",
+    "url": "https://www.heartcitytoyota.com/new-inventory/index.htm?make=Toyota&model=Land%20Cruiser"
+  },
+  {
+    "dealer_id": 115,
+    "dealer_name": "CAMELBACK TOYOTA",
+    "dealer_code": "2036",
+    "backend_type": "CDK_GLOBAL",
+    "url": "https://www.camelbacktoyota.com/new-inventory/index.htm?make=Toyota&model=Land%20Cruiser"
+  },
+  {
+    "dealer_id": 137,
+    "dealer_name": "FOX TOYOTA OF CADILLAC",
+    "dealer_code": "21115",
+    "backend_type": "CDK_GLOBAL",
+    "url": "https://www.foxtoyotaofcadillac.com/new-inventory/index.htm?make=Toyota&model=Land%20Cruiser"
+  },
+  {
+    "dealer_id": 187,
+    "dealer_name": "DAVID WILSON TOYOTA OF LV",
+    "dealer_code": "27024",
+    "backend_type": "CDK_GLOBAL",
+    "url": "www.dwtoyotalasvegas.com/new-inventory/index.htm?make=Toyota&model=Land%20Cruiser"
+  },
+  {
+    "dealer_id": 172,
+    "dealer_name": "TOYOTA OF BOZEMAN",
+    "dealer_code": "25060",
+    "backend_type": "CDK_GLOBAL",
+    "url": "https://www.toyotaofbozeman.com/new-inventory/index.htm?make=Toyota&model=Land%20Cruiser"
+  },
+  {
+    "dealer_id": 184,
+    "dealer_name": "AN TOYOTA LAS VEGAS",
+    "dealer_code": "27021",
+    "backend_type": "CDK_GLOBAL",
+    "url": "https://www.dwtoyotalasvegas.com/new-inventory/index.htm?make=Toyota&model=Land%20Cruiser"
+  },
+  {
+    "dealer_id": 242,
+    "dealer_name": "JOSEPH TOYOTA CINCINNATI",
+    "dealer_code": "34089",
+    "backend_type": "CDK_GLOBAL",
+    "url": "https://www.josephtoyota.com/new-inventory/index.htm?make=Toyota&model=Land%20Cruiser"
+  },
+  {
+    "dealer_id": 243,
+    "dealer_name": "BRUNSWICK TOYOTA",
+    "dealer_code": "34090",
+    "backend_type": "CDK_GLOBAL",
+    "url": "https://www.brunswick-toyota.com/new-inventory/index.htm?make=Toyota&model=Land%20Cruiser"
+  },
+  {
+    "dealer_id": 43,
+    "dealer_name": "EVANS TOYOTA",
+    "dealer_code": "13035",
+    "backend_type": "DEALER_SOCKET",
+    "url": "https://www.evanstoyota.com/search/new-toyota-land-cruiser"
+  },
+  {
+    "dealer_id": 10,
+    "dealer_name": "LOMBARD TOYOTA",
+    "dealer_code": "12074",
+    "backend_type": "DEALER_SOCKET",
+    "url": "https://www.lombardtoyota.com/search/new-toyota-land-cruiser"
+  },
+  {
+    "dealer_id": 17,
+    "dealer_name": "CROWN TOYOTA",
+    "dealer_code": "12111",
+    "backend_type": "DEALER_SOCKET",
+    "url": "https://www.crowntoyota.com/search/new-toyota-land-cruiser"
+  },
+  {
+    "dealer_id": 56,
+    "dealer_name": "ANDY MOHR TOYOTA  INC.",
+    "dealer_code": "13070",
+    "backend_type": "DEALER_SOCKET",
+    "url": "https://www.andymohrtoyota.com/search/new-toyota-land-cruiser"
+  },
+  {
+    "dealer_id": 78,
+    "dealer_name": "TOYOTA OF BOWLING GREEN",
+    "dealer_code": "16042",
+    "backend_type": "DEALER_SOCKET",
+    "url": "https://www.toyotaofbowlinggreen.com/search/new-toyota-land-cruiser"
+  },
+  {
+    "dealer_id": 80,
+    "dealer_name": "TOYOTA SOUTH",
+    "dealer_code": "16049",
+    "backend_type": "DEALER_SOCKET",
+    "url": "https://www.southtoyota.com/search/new-toyota-land-cruiser"
+  },
+  {
+    "dealer_id": 83,
+    "dealer_name": "WALTERS TOYOTA",
+    "dealer_code": "16055",
+    "backend_type": "DEALER_SOCKET",
+    "url": "https://www.walterstoyota.com/search/new-toyota-land-cruiser"
+  },
+  {
+    "dealer_id": 103,
+    "dealer_name": "JAFFARIAN TOYOTA",
+    "dealer_code": "20006",
+    "backend_type": "DEALER_SOCKET",
+    "url": "https://www.jaffariantoyota.com/search/new-toyota-land-cruiser"
+  },
+  {
+    "dealer_id": 89,
+    "dealer_name": "DARCARS TOYOTA",
+    "dealer_code": "19043",
+    "backend_type": "DEALER_SOCKET",
+    "url": "https://www.darcarstoyota.com/search/new-toyota-land-cruiser"
+  },
+  {
+    "dealer_id": 99,
+    "dealer_name": "KOONS TOYOTA ANNAPOLIS",
+    "dealer_code": "19079",
+    "backend_type": "DEALER_SOCKET",
+    "url": "https://www.koonstoyotaannapolis.com/search/new-toyota-land-cruiser"
+  },
+  {
+    "dealer_id": 25,
+    "dealer_name": "ST. CHARLES TOYOTA",
+    "dealer_code": "12138",
+    "backend_type": "DEALER_INSPIRE",
+    "url": "https://www.stcharlestoyota.com/new-vehicles/toyota/land-cruiser/"
+  },
+  {
+    "dealer_id": 67,
+    "dealer_name": "MCGRATH TOYOTA IOWA CITY",
+    "dealer_code": "14055",
+    "backend_type": "DEALER_INSPIRE",
+    "url": "https://www.toyotaiowacity.com/new-vehicles/toyota/land-cruiser/"
+  },
+  {
+    "dealer_id": 82,
+    "dealer_name": "OXMOOR TOYOTA",
+    "dealer_code": "16051",
+    "backend_type": "DEALER_INSPIRE",
+    "url": "https://www.oxmoortoyota.com/new-vehicles/toyota/land-cruiser/"
+  },
+  {
+    "dealer_id": 129,
+    "dealer_name": "METRO TOYOTA",
+    "dealer_code": "21072",
+    "backend_type": "DEALER_INSPIRE",
+    "url": "https://www.metro-toyota.com/new-vehicles/toyota/land-cruiser/"
+  },
+  {
+    "dealer_id": 212,
+    "dealer_name": "QUEENSBORO TOYOTA",
+    "dealer_code": "31039",
+    "backend_type": "DEALER_INSPIRE",
+    "url": "https://www.queensborotoyota.com/new-vehicles/toyota/land-cruiser/"
+  },
+  {
+    "dealer_id": 155,
+    "dealer_name": "DAHL TOYOTA",
+    "dealer_code": "22054",
+    "backend_type": "DEALER_INSPIRE",
+    "url": "https://www.dahltoyotasheboygan.com/new-vehicles/toyota/land-cruiser/"
+  },
+  {
+    "dealer_id": 170,
+    "dealer_name": "VICTORY TOYOTA/ST. LOUIS",
+    "dealer_code": "24088",
+    "backend_type": "DEALER_INSPIRE",
+    "url": "https://www.victorytoyotastlouis.com/new-vehicles/toyota/land-cruiser/"
+  },
+  {
+    "dealer_id": 176,
+    "dealer_name": "BAXTER TOYOTA OF LINCOLN",
+    "dealer_code": "26024",
+    "backend_type": "DEALER_INSPIRE",
+    "url": "https://www.toyotaoflincoln.com/new-vehicles/toyota/land-cruiser/"
+  },
+  {
+    "dealer_id": 211,
+    "dealer_name": "SANDIA TOYOTA",
+    "dealer_code": "30050",
+    "backend_type": "DEALER_INSPIRE",
+    "url": "https://www.sandiatoyota.com/new-vehicles/toyota/land-cruiser/"
+  },
+  {
+    "dealer_id": 221,
+    "dealer_name": "ATLANTIC TOYOTA",
+    "dealer_code": "31166",
+    "backend_type": "DEALER_INSPIRE",
+    "url": "https://www.atlantictoyota.com/new-vehicles/toyota/land-cruiser/"
+  },
+  {
+    "dealer_id": 29,
+    "dealer_name": "BRIAN BEMIS TOYOTA/DEKALB",
+    "dealer_code": "12151",
+    "backend_type": "DEALERON",
+    "url": "https://www.dekalbtoyota.com/new-vehicles/toyota/land-cruiser/"
+  },
+  {
+    "dealer_id": 125,
+    "dealer_name": "PAGE TOYOTA",
+    "dealer_code": "21039",
+    "backend_type": "DEALERON",
+    "url": "https://www.pagetoyota.com/new-vehicles/toyota/land-cruiser/"
+  },
+  {
+    "dealer_id": 126,
+    "dealer_name": "LAFONTAINE TOYOTA",
+    "dealer_code": "21061",
+    "backend_type": "DEALERON",
+    "url": "https://www.lafontainetoyota.com/new-vehicles/toyota/land-cruiser/"
+  },
+  {
+    "dealer_id": 6,
+    "dealer_name": "TETON TOYOTA",
+    "dealer_code": "11035",
+    "backend_type": "TEAM_VELOCITY",
+    "url": "https://www.tetontoyota.com/inventory/new/toyota/land-cruiser"
+  },
+  {
+    "dealer_id": 37,
+    "dealer_name": "TOYOTA ON EDENS",
+    "dealer_code": "12167",
+    "backend_type": "TEAM_VELOCITY",
+    "url": "https://www.toyotaonedens.com/inventory/new/toyota/land-cruiser"
+  },
+  {
+    "dealer_id": 183,
+    "dealer_name": "FINDLAY TOYOTA",
+    "dealer_code": "27020",
+    "backend_type": "FOX_DEALER",
+    "url": "https://www.findlaytoyota.com/new-inventory?make=Toyota&model=Land%20Cruiser"
+  },
+  {
+    "dealer_id": 121,
+    "dealer_name": "FINDLAY TOYOTA PRESCOTT",
+    "dealer_code": "2055",
+    "backend_type": "FOX_DEALER",
+    "url": "https://www.findlaytoyotaprescott.com/new-inventory?make=Toyota&model=Land%20Cruiser"
+  }
+]
